@@ -32,25 +32,20 @@ Get your phone ready for a protest: limit tracking and protect your anonymity.
 - **Almost nothing stored:** the SHA-256 fingerprint of a checked device name and, after a crash, the error report until you send or dismiss it. Cloud backup is off.
 - **Feedback and crash reports** go through your own email app, only when you choose to send them.
 
-<details>
-<summary>Development</summary>
+## Contributing
 
-Requirements: macOS, Android SDK (`~/Library/Android/sdk`, platform 37), JDK 17 or 21 (the one bundled with Android Studio is detected automatically).
+Help is welcome.
 
-Scripts that act on a device never pick one implicitly: name it with `ANDROID_SERIAL=<serial number>` (given by `adb devices`). They refuse any device other than a phone or a tablet, and refuse to start when several devices are connected.
+- **Report a bug or suggest an idea:** [open an issue](https://github.com/Protest-Mode/protest-mode/issues).
+- **Improve a translation:** app texts are in `app/src/main/res/values-*/strings.xml`, store texts in `fastlane/metadata/android/`.
+- **Change the code:** open the project in Android Studio, or build it from a terminal:
 
 ```sh
-scripts/build.sh       # ktlint, lint, unit tests, debug APK
-scripts/test.sh        # all of the above; + instrumented tests if ANDROID_SERIAL names a phone
-scripts/install.sh     # installs and launches the debug build (ANDROID_SERIAL required)
-scripts/update-deps.sh # after a dependency update: regenerates and compares the checksums
-scripts/audit.sh       # checks the release APK (permissions, components, network code)
-scripts/icons.sh       # regenerates the icons of each language from art/logo.svg (local BentonSans font required)
+./gradlew assembleDebug                             # build the app
+./gradlew ktlintCheck lintDebug testDebugUnitTest   # check and test before a pull request
 ```
 
-Every push is checked by [GitHub Actions](.github/workflows/ci.yml). Pushing a `v*` tag builds, audits and signs the app, publishes it to Google Play (production, `scripts/play-publish.py`), then attaches the APK to a [GitHub release](https://github.com/Protest-Mode/protest-mode/releases). A tag with a suffix (`v1.2.0-rc.1`) only makes a GitHub pre-release.
-
-</details>
+Every pull request is checked automatically.
 
 ## Credits
 
