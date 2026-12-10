@@ -33,15 +33,6 @@ Get your phone ready for a protest: limit tracking and protect your anonymity.
 - **Feedback and crash reports** go through your own email app, only when you choose to send them.
 
 <details>
-<summary>Full list of permissions</summary>
-
-`ACCESS_WIFI_STATE`, `ACCESS_NETWORK_STATE`, `BLUETOOTH` (API ≤ 30), `BLUETOOTH_ADMIN` (API ≤ 32), `NFC`, `USE_FINGERPRINT` (API ≤ 28), `USE_BIOMETRIC`, `QUERY_ADVANCED_PROTECTION_MODE`.
-
-AndroidX also adds `app.protestmode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`, an internal signature permission that only lets the app itself reach its own receivers. It grants no access.
-
-</details>
-
-<details>
 <summary>Development</summary>
 
 Requirements: macOS, Android SDK (`~/Library/Android/sdk`, platform 37), JDK 17 or 21 (the one bundled with Android Studio is detected automatically).
