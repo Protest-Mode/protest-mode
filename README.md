@@ -6,8 +6,8 @@
 
 Get your phone ready for a protest: limit tracking and protect your anonymity.
 
-<a href="https://play.google.com/store/apps/details?id=app.protestmode"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80" alt="Get it on Google Play"></a>
-<a href="https://github.com/Protest-Mode/protest-mode/releases/latest"><img src="https://img.shields.io/github/v/release/Protest-Mode/protest-mode?label=Download%20APK&logo=android&style=for-the-badge&color=FDD25B&labelColor=000000" height="54" alt="Download APK"></a>
+<a href="https://play.google.com/store/apps/details?id=app.protestmode"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-FDD25B?logo=googleplay&style=for-the-badge&labelColor=000000" height="40" alt="Get it on Google Play"></a>
+<a href="https://github.com/Protest-Mode/protest-mode/releases/latest"><img src="https://img.shields.io/github/v/release/Protest-Mode/protest-mode?label=Download%20APK&logo=android&logoColor=white&style=for-the-badge&color=FDD25B&labelColor=000000" height="40" alt="Download APK"></a>
 
 [![CI](https://github.com/Protest-Mode/protest-mode/actions/workflows/ci.yml/badge.svg)](https://github.com/Protest-Mode/protest-mode/actions/workflows/ci.yml)
 ![Android 6.0+](https://img.shields.io/badge/Android-6.0%2B-3DDC84?logo=android&logoColor=white)
@@ -19,18 +19,18 @@ Get your phone ready for a protest: limit tracking and protect your anonymity.
 
 ## Features
 
-- 🚦 **Your protection at a glance:** exposed, partially protected or discreet.
-- 🔍 **20 settings checked:** radios and location, screen lock and encryption, device name, voice assistant…
-- 👉 **Direct access to settings:** open the right screen, with what to do for your Android version. You decide every change.
-- 🕶️ **A discreet icon:** the app can look like a weather, clock, calculator, flashlight or compass app.
-- 🌍 **English, French, Spanish and Italian,** following the language of the phone.
+- **Your protection at a glance:** exposed, partially protected or discreet.
+- **20 settings checked:** radios and location, screen lock and encryption, device name, voice assistant…
+- **Direct access to settings:** open the right screen, with what to do for your Android version. You decide every change.
+- **A discreet icon:** the app can look like a weather, clock, calculator, flashlight or compass app.
+- **English, French, Spanish and Italian,** following the language of the phone.
 
 ## Privacy
 
-- 📵 **No `INTERNET` permission:** no data can leave the phone. No account, no ads, no SDK, no telemetry.
-- 🔐 **Normal permissions only,** to read the state of the settings.
-- 🗑️ **Almost nothing stored:** the SHA-256 fingerprint of a checked device name and, after a crash, the error report until you send or dismiss it. Cloud backup is off.
-- ✉️ **Feedback and crash reports** go through your own email app, only when you choose to send them.
+- **No `INTERNET` permission:** no data can leave the phone. No account, no ads, no SDK, no telemetry.
+- **Normal permissions only,** to read the state of the settings.
+- **Almost nothing stored:** the SHA-256 fingerprint of a checked device name and, after a crash, the error report until you send or dismiss it. Cloud backup is off.
+- **Feedback and crash reports** go through your own email app, only when you choose to send them.
 
 <details>
 <summary>Full list of permissions</summary>
