@@ -55,7 +55,7 @@ scripts/audit.sh       # checks the release APK (permissions, components, networ
 scripts/icons.sh       # regenerates the icons of each language from art/logo.svg (local BentonSans font required)
 ```
 
-Every push is checked by [GitHub Actions](.github/workflows/ci.yml). Pushing a `v*` tag builds, audits and signs the APK, then publishes it as a [release](https://github.com/Protest-Mode/protest-mode/releases).
+Every push is checked by [GitHub Actions](.github/workflows/ci.yml). Pushing a `v*` tag builds, audits and signs the app, publishes it to Google Play (production, `scripts/play-publish.py`), then attaches the APK to a [GitHub release](https://github.com/Protest-Mode/protest-mode/releases). A tag with a suffix (`v1.2.0-rc.1`) only makes a GitHub pre-release.
 
 </details>
 
