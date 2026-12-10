@@ -35,7 +35,7 @@ jobs:
 
       - name: Install the Android platform and zsh
         run: |
-          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" "build-tools;37.0.0" > /dev/null
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" > /dev/null
           sudo apt-get install -y -qq zsh > /dev/null
 
       - name: Match the tag with the app version
