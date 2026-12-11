@@ -31,6 +31,11 @@ jobs:
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" > /dev/null
           sudo apt-get install -y -qq zsh > /dev/null
 
+      - name: Check the AOSP labels
+        run: |
+          python3 -I scripts/test_aosp_labels.py
+          python3 -I scripts/aosp-labels.py --check
+
       - name: Check, test and build
         run: ./gradlew --console=plain ktlintCheck lintDebug testDebugUnitTest assembleRelease
 

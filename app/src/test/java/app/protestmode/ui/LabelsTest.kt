@@ -70,7 +70,7 @@ class LabelsTest {
     @Test
     fun aCheckedUnreadableSettingIsProtected() {
         val row = SettingRow(SettingId.DEVICE_NAME, SettingState.UNKNOWN, confirmed = true)
-        assertEquals(R.string.setting_state_confirmed, row.stateRes())
+        assertEquals(R.string.setting_state_confirmed, row.stateText().id)
         assertNull(row.whyRes())
     }
 
@@ -82,13 +82,13 @@ class LabelsTest {
             confirmed = false,
             guidance = BiometricsSetting.USE_LOCKDOWN
         )
-        assertEquals(R.string.state_lockdown_available, row.stateRes())
+        assertEquals(R.string.state_lockdown_available, row.stateText().id)
         assertEquals(R.string.target_unknown, row.verdictRes())
         assertEquals(R.string.why_lockdown, row.whyRes())
-        assertEquals(R.string.instruction_lockdown, row.instructionRes())
+        assertEquals(R.string.instruction_lockdown, row.instruction().id)
         assertEquals(R.string.action_understood, row.confirmRes())
         assertEquals(false, row.confirmsInList)
-        assertEquals(R.string.state_lockdown_confirmed, row.copy(confirmed = true).stateRes())
+        assertEquals(R.string.state_lockdown_confirmed, row.copy(confirmed = true).stateText().id)
         assertEquals(true, row.copy(confirmed = true).dependsOnUser)
         assertEquals(false, row.dependsOnUser)
     }
@@ -103,6 +103,6 @@ class LabelsTest {
                 guidance = BiometricsSetting.SHOW_LOCKDOWN
             )
         assertEquals(R.string.target_secure, row.verdictRes())
-        assertEquals(R.string.instruction_lockdown_option, row.instructionRes())
+        assertEquals(R.string.instruction_lockdown_option, row.instruction().id)
     }
 }

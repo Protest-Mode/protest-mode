@@ -36,7 +36,7 @@ class AirplaneSettingTest {
 
     @Test
     fun hasItsOwnStepAndReason() {
-        assertEquals(R.string.instruction_airplane, AirplaneSetting.instructionRes)
+        assertEquals(TextRes(R.string.instruction_airplane), AirplaneSetting.instruction)
         assertEquals(R.string.why_airplane, AirplaneSetting.whyRes)
         assertEquals(R.string.target_enable, AirplaneSetting.actionRes)
     }

@@ -10,7 +10,7 @@ object DeveloperOptionsSetting : Setting {
     override val titleRes = R.string.setting_developer_options
     override val iconRes = R.drawable.ic_code
     override val whyRes = R.string.why_developer_options
-    override val instructionRes = R.string.instruction_developer_options
+    override val instruction = TextRes(R.string.instruction_developer_options, listOf(R.string.aosp_developer_options))
     override val observedUris =
         listOf(
             globalUri(Settings.Global.DEVELOPMENT_SETTINGS_ENABLED),

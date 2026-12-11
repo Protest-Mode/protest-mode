@@ -140,7 +140,7 @@ class MainScreenUiTest {
         )
         show(loadedState(listOf(row)))
         compose.onNodeWithText(title(SettingId.BIOMETRICS)).performClick()
-        compose.onNode(inDialog(text(R.string.instruction_lockdown))).assertExists()
+        compose.onNode(inDialog(text(BiometricsSetting.USE_LOCKDOWN.instruction))).assertExists()
         assertTrue(recorded.opened.isEmpty())
         assertTrue(hasNoNode(text(R.string.action_understood)))
     }

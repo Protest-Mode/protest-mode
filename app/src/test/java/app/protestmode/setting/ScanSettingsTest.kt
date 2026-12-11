@@ -56,28 +56,40 @@ class ScanSettingsTest {
     @Test
     @Config(sdk = [23])
     fun givesTheMenuPathBeforeAndroid8() {
-        assertEquals(R.string.instruction_wifi_scan_menu, WifiScanSetting.instructionRes)
-        assertEquals(R.string.instruction_ble_scan_menu, BleScanSetting.instructionRes)
+        assertEquals(
+            TextRes(
+                R.string.instruction_scan_menu,
+                listOf(R.string.aosp_location, R.string.aosp_scanning, R.string.aosp_wifi_scanning)
+            ),
+            WifiScanSetting.instruction
+        )
+        assertEquals(R.string.aosp_bluetooth_scanning, BleScanSetting.instruction.args.last())
     }
 
     @Test
     @Config(sdk = [26])
     fun givesTheScanningEntryOnAndroid8() {
-        assertEquals(R.string.instruction_wifi_scan_entry, WifiScanSetting.instructionRes)
+        assertEquals(R.string.instruction_scan_entry, WifiScanSetting.instruction.id)
     }
 
     @Test
     @Config(sdk = [28])
     fun namesTheSwitchOnlyWhenTheScreenOpensDirectly() {
-        assertEquals(R.string.instruction_wifi_scan, WifiScanSetting.instructionRes)
-        assertEquals(R.string.instruction_ble_scan, BleScanSetting.instructionRes)
+        assertEquals(
+            TextRes(R.string.instruction_scan, listOf(R.string.aosp_wifi_scanning)),
+            WifiScanSetting.instruction
+        )
+        assertEquals(
+            TextRes(R.string.instruction_scan, listOf(R.string.aosp_bluetooth_scanning)),
+            BleScanSetting.instruction
+        )
     }
 
     @Test
     fun givesNoMenuPathOnVendorSkins() {
         ShadowBuild.setManufacturer("samsung")
-        assertEquals(R.string.instruction_wifi_scan_vendor, WifiScanSetting.instructionRes)
-        assertEquals(R.string.instruction_ble_scan_vendor, BleScanSetting.instructionRes)
+        assertEquals(TextRes(R.string.instruction_wifi_scan_vendor), WifiScanSetting.instruction)
+        assertEquals(TextRes(R.string.instruction_ble_scan_vendor), BleScanSetting.instruction)
     }
 
     @Test

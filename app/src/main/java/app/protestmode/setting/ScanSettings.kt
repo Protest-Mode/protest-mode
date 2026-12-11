@@ -18,14 +18,15 @@ internal object ScanScreens {
         Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS)
     )
 
-    @StringRes
-    fun instruction(@StringRes menu: Int, @StringRes entry: Int, @StringRes direct: Int, @StringRes vendor: Int): Int =
-        when {
-            VendorSkin.matches() -> vendor
-            Build.VERSION.SDK_INT < Build.VERSION_CODES.O -> menu
-            Build.VERSION.SDK_INT < Build.VERSION_CODES.P -> entry
-            else -> direct
+    fun instruction(@StringRes scan: Int, @StringRes vendor: Int): TextRes {
+        val path = listOf(R.string.aosp_location, R.string.aosp_scanning, scan)
+        return when {
+            VendorSkin.matches() -> TextRes(vendor)
+            Build.VERSION.SDK_INT < Build.VERSION_CODES.O -> TextRes(R.string.instruction_scan_menu, path)
+            Build.VERSION.SDK_INT < Build.VERSION_CODES.P -> TextRes(R.string.instruction_scan_entry, path)
+            else -> TextRes(R.string.instruction_scan, listOf(scan))
         }
+    }
 }
 
 object WifiScanSetting : Setting {
@@ -33,13 +34,8 @@ object WifiScanSetting : Setting {
     override val titleRes = R.string.setting_wifi_scan
     override val iconRes = R.drawable.ic_wifi_scan
     override val whyRes = R.string.why_wifi_scan
-    override val instructionRes
-        get() = ScanScreens.instruction(
-            R.string.instruction_wifi_scan_menu,
-            R.string.instruction_wifi_scan_entry,
-            R.string.instruction_wifi_scan,
-            R.string.instruction_wifi_scan_vendor
-        )
+    override val instruction
+        get() = ScanScreens.instruction(R.string.aosp_wifi_scanning, R.string.instruction_wifi_scan_vendor)
     override val observedUris = listOf(globalUri(HiddenKeys.WIFI_SCAN_ALWAYS_ENABLED))
 
     override fun isAvailable(context: Context) = context.packageManager.hasSystemFeature(PackageManager.FEATURE_WIFI)
@@ -63,13 +59,8 @@ object BleScanSetting : Setting {
     override val titleRes = R.string.setting_ble_scan
     override val iconRes = R.drawable.ic_ble_scan
     override val whyRes = R.string.why_ble_scan
-    override val instructionRes
-        get() = ScanScreens.instruction(
-            R.string.instruction_ble_scan_menu,
-            R.string.instruction_ble_scan_entry,
-            R.string.instruction_ble_scan,
-            R.string.instruction_ble_scan_vendor
-        )
+    override val instruction
+        get() = ScanScreens.instruction(R.string.aosp_bluetooth_scanning, R.string.instruction_ble_scan_vendor)
     override val observedUris = listOf(globalUri(HiddenKeys.BLE_SCAN_ALWAYS_ENABLED))
 
     override fun isAvailable(context: Context) =

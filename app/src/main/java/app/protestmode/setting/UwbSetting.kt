@@ -13,7 +13,8 @@ object UwbSetting : Setting {
     override val titleRes = R.string.setting_uwb
     override val iconRes = R.drawable.ic_uwb
     override val whyRes = R.string.why_uwb
-    override val instructionRes = R.string.instruction_uwb
+    override val instruction =
+        TextRes(R.string.instruction_uwb, listOf(R.string.aosp_connection_preferences, R.string.aosp_uwb))
 
     override fun isAvailable(context: Context) =
         Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && context.packageManager.hasSystemFeature(FEATURE_UWB)

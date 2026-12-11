@@ -23,13 +23,14 @@ import app.protestmode.setting.SettingCatalog
 import app.protestmode.ui.RowStatus
 import app.protestmode.ui.SettingRow
 import app.protestmode.ui.confirmRes
-import app.protestmode.ui.instructionRes
+import app.protestmode.ui.instruction
 import app.protestmode.ui.isGesture
+import app.protestmode.ui.stringResource
 
 @Composable
 fun SettingDialog(row: SettingRow, onOpenSettings: () -> Unit, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     val setting = SettingCatalog[row.id]
-    val steps = stringResource(row.instructionRes()).lines().filter { it.isNotBlank() }
+    val steps = stringResource(row.instruction()).lines().filter { it.isNotBlank() }
     val stepsTitle = if (steps.size == 1) R.string.setting_steps_one else R.string.setting_steps_many
     AlertDialog(
         onDismissRequest = onDismiss,

@@ -14,12 +14,15 @@ android {
         applicationId = appId
         minSdk = 23
         targetSdk = 36
-        versionCode = 10
-        versionName = "1.0.0"
+        versionCode = 11
+        versionName = "1.1.0"
         // AndroidX ships its strings in about a hundred languages; the app only offers these ones.
         androidResources.localeFilters += listOf("en", "fr", "fr-rCA", "es", "b+es+419", "it")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+
+    // Names of Android settings, generated from AOSP by scripts/aosp-labels.py.
+    sourceSets.getByName("main").res.directories += "src/main/res-aosp"
 
     buildTypes {
         release {
@@ -49,6 +52,8 @@ android {
     testOptions {
         unitTests.isIncludeAndroidResources = true
         unitTests.all {
+            // Robolectric keeps one Android runtime per API level tested: the default 512 MB is too little.
+            it.maxHeapSize = "2g"
             // Robolectric reaches JDK internals to emulate the shared memory of recent Android releases.
             it.jvmArgs(
                 "--add-exports=java.base/jdk.internal.access=ALL-UNNAMED",

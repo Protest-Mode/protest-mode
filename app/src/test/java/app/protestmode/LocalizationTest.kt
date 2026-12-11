@@ -3,6 +3,8 @@ package app.protestmode
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import app.protestmode.setting.BiometricsSetting
+import app.protestmode.setting.LockDelaySetting
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -57,17 +59,42 @@ class LocalizationTest {
     @Config(qualifiers = "b+es+419")
     fun latinAmericanSpanishKeepsTheSpanishStrings() = assertEquals("Seguimiento de la ubicación", label())
 
-    @Test
-    @Config(qualifiers = "fr-rCA")
-    fun canadianFrenchNamesTheLockdownButtonItsOwnWay() {
-        assertEquals("Mode Manif", appName())
-        assertTrue(context.getString(R.string.instruction_lockdown).contains("Verrouillage"))
-    }
+    private fun lockdown() = BiometricsSetting.USE_LOCKDOWN.instruction.resolve(context.resources)
 
     @Test
-    @Config(qualifiers = "fr")
-    fun frenchNamesTheLockdownButtonVerrouiller() =
-        assertTrue(context.getString(R.string.instruction_lockdown).contains("Verrouiller"))
+    @Config(qualifiers = "fr-rCA", sdk = [35])
+    fun canadianFrenchNamesTheLockdownButtonItsOwnWay() {
+        assertEquals("Mode Manif", appName())
+        assertTrue(lockdown(), lockdown().contains("« Verrouillage »"))
+    }
+
+    // The names come from AOSP for each version: Android 9 to 12L say "Verrouillé".
+    @Test
+    @Config(qualifiers = "fr", sdk = [30])
+    fun frenchNamesTheLockdownButtonVerrouilleOnAndroid11() =
+        assertTrue(lockdown(), lockdown().contains("« Verrouillé »"))
+
+    @Test
+    @Config(qualifiers = "fr", sdk = [33])
+    fun frenchNamesTheLockdownButtonVerrouillerFromAndroid13() =
+        assertTrue(lockdown(), lockdown().contains("« Verrouiller »"))
+
+    @Test
+    @Config(qualifiers = "es", sdk = [29])
+    fun spanishNamesTheLockdownButtonByVersion() = assertTrue(lockdown(), lockdown().contains("«Bloqueo seguro»"))
+
+    @Test
+    @Config(qualifiers = "en", sdk = [28])
+    fun englishNamesTheScreenTimeoutSleepUpToAndroid9() =
+        assertTrue(LockDelaySetting.instruction.resolve(context.resources).startsWith("Shorten “Sleep”"))
+
+    @Test
+    @Config(qualifiers = "en", sdk = [35])
+    fun englishQuotesEveryNameOfTheLockDelay() = assertEquals(
+        "Shorten “Screen timeout”\nSet “Lock after screen timeout” to “Immediately”\n" +
+            "Turn on “Power button instantly locks”",
+        LockDelaySetting.instruction.resolve(context.resources)
+    )
 
     @Test
     @Config(qualifiers = "it")

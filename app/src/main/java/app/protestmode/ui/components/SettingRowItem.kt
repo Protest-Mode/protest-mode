@@ -32,7 +32,8 @@ import app.protestmode.ui.a11yRes
 import app.protestmode.ui.confirmRes
 import app.protestmode.ui.confirmsInList
 import app.protestmode.ui.dependsOnUser
-import app.protestmode.ui.stateRes
+import app.protestmode.ui.stateText
+import app.protestmode.ui.stringResource
 import app.protestmode.ui.theme.LocalStatusColors
 import app.protestmode.ui.verdictRes
 import app.protestmode.ui.whyRes
@@ -41,7 +42,7 @@ import app.protestmode.ui.whyRes
 fun SettingRowItem(row: SettingRow, onClick: () -> Unit, onConfirm: () -> Unit, modifier: Modifier = Modifier) {
     val setting = SettingCatalog[row.id]
     val title = stringResource(setting.titleRes)
-    val state = stringResource(row.stateRes())
+    val state = stringResource(row.stateText())
     val verdict = stringResource(row.verdictRes())
     val risk = stringResource(row.id.risk.a11yRes())
     val why = row.whyRes()?.let { stringResource(it) }

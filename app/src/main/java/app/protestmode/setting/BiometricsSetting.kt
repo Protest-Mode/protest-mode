@@ -19,7 +19,7 @@ object BiometricsSetting : Setting {
     override val iconRes = R.drawable.ic_fingerprint
     override val whyRes = R.string.why_biometrics
     override val actionRes = R.string.target_remove
-    override val instructionRes = R.string.instruction_biometrics
+    override val instruction = TextRes(R.string.instruction_biometrics)
     override val onLabelRes = R.string.state_enrolled
     override val offLabelRes = R.string.state_none
     override val observedUris = listOf(secureUri(HiddenKeys.LOCKDOWN_IN_POWER_MENU))
@@ -95,17 +95,17 @@ object BiometricsSetting : Setting {
 
     internal val USE_LOCKDOWN =
         Guidance(
-            instructionRes = R.string.instruction_lockdown,
+            instruction = TextRes(R.string.instruction_lockdown, listOf(R.string.aosp_lockdown)),
             whyRes = R.string.why_lockdown,
             unknownLabelRes = R.string.state_lockdown_available,
             confirmRes = R.string.action_understood,
-            confirmedLabelRes = R.string.state_lockdown_confirmed,
+            confirmedLabel = TextRes(R.string.state_lockdown_confirmed, listOf(R.string.aosp_lockdown)),
             opensSettings = false
         )
 
     internal val SHOW_LOCKDOWN =
         Guidance(
-            instructionRes = R.string.instruction_lockdown_option,
+            instruction = TextRes(R.string.instruction_lockdown_option, listOf(R.string.aosp_lockdown_option)),
             whyRes = R.string.why_biometrics,
             actionRes = R.string.target_secure
         )

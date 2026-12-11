@@ -1,0 +1,2547 @@
+{
+ "labels": {
+  "bluetooth_scanning": {
+   "23": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "24": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "25": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "26": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "27": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "28": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Scansione di dispositivi Bluetooth"
+    }
+   },
+   "29": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Scansione di dispositivi Bluetooth"
+    }
+   },
+   "30": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Scansione di dispositivi Bluetooth"
+    }
+   },
+   "31": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "32": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "33": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "34": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Ricerca di dispositivi Bluetooth"
+    }
+   },
+   "35": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Scansione di dispositivi Bluetooth"
+    }
+   },
+   "36": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Scansione Bluetooth"
+    }
+   },
+   "37": {
+    "source": "settings:location_scanning_bluetooth_always_scanning_title",
+    "values": {
+     "values": "Bluetooth scanning",
+     "values-b+es+419": "Búsqueda de dispositivos Bluetooth",
+     "values-es": "Búsqueda de dispositivos Bluetooth",
+     "values-fr": "Recherche Bluetooth",
+     "values-fr-rCA": "Recherche d'appareils Bluetooth",
+     "values-it": "Scansione Bluetooth"
+    }
+   }
+  },
+  "connection_preferences": {
+   "31": {
+    "source": "settings:connected_device_connections_title",
+    "values": {
+     "values": "Connection preferences",
+     "values-b+es+419": "Preferencias de conexión",
+     "values-es": "Preferencias de conexión",
+     "values-fr": "Préférences de connexion",
+     "values-fr-rCA": "Préférences de connexion",
+     "values-it": "Preferenze di connessione"
+    }
+   },
+   "32": {
+    "source": "settings:connected_device_connections_title",
+    "values": {
+     "values": "Connection preferences",
+     "values-b+es+419": "Preferencias de conexión",
+     "values-es": "Preferencias de conexión",
+     "values-fr": "Préférences de connexion",
+     "values-fr-rCA": "Préférences de connexion",
+     "values-it": "Preferenze di connessione"
+    }
+   },
+   "33": {
+    "source": "settings:connected_device_connections_title",
+    "values": {
+     "values": "Connection preferences",
+     "values-b+es+419": "Preferencias de conexión",
+     "values-es": "Preferencias de conexión",
+     "values-fr": "Préférences de connexion",
+     "values-fr-rCA": "Préférences de connexion",
+     "values-it": "Preferenze di connessione"
+    }
+   },
+   "34": {
+    "source": "settings:connected_device_connections_title",
+    "values": {
+     "values": "Connection preferences",
+     "values-b+es+419": "Preferencias de conexión",
+     "values-es": "Preferencias de conexión",
+     "values-fr": "Préférences de connexion",
+     "values-fr-rCA": "Préférences de connexion",
+     "values-it": "Preferenze di connessione"
+    }
+   },
+   "35": {
+    "source": "settings:connected_device_connections_title",
+    "values": {
+     "values": "Connection preferences",
+     "values-b+es+419": "Preferencias de conexión",
+     "values-es": "Preferencias de conexión",
+     "values-fr": "Préférences de connexion",
+     "values-fr-rCA": "Préférences de connexion",
+     "values-it": "Preferenze di connessione"
+    }
+   },
+   "36": {
+    "source": "settings:connected_device_connections_title",
+    "values": {
+     "values": "Connection preferences",
+     "values-b+es+419": "Preferencias de conexión",
+     "values-es": "Preferencias de conexión",
+     "values-fr": "Préférences de connexion",
+     "values-fr-rCA": "Préférences de connexion",
+     "values-it": "Preferenze di connessione"
+    }
+   },
+   "37": {
+    "source": "settings:connected_device_connections_title",
+    "values": {
+     "values": "Connection preferences",
+     "values-b+es+419": "Preferencias de conexión",
+     "values-es": "Preferencias de conexión",
+     "values-fr": "Préférences de connexion",
+     "values-fr-rCA": "Préférences de connexion",
+     "values-it": "Preferenze di connessione"
+    }
+   }
+  },
+  "developer_options": {
+   "23": {
+    "source": "settings:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones del programador",
+     "values-es": "Opciones de desarrollo",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les développeurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "24": {
+    "source": "settingslib:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones del programador",
+     "values-es": "Opciones de desarrollo",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les développeurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "25": {
+    "source": "settingslib:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones del programador",
+     "values-es": "Opciones de desarrollo",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les développeurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "26": {
+    "source": "settingslib:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones del programador",
+     "values-es": "Opciones para desarrolladores",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les concepteurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "27": {
+    "source": "settingslib:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones del programador",
+     "values-es": "Opciones para desarrolladores",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les concepteurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "28": {
+    "source": "settingslib:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones para programadores",
+     "values-es": "Opciones para desarrolladores",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les concepteurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "29": {
+    "source": "settingslib:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones para programadores",
+     "values-es": "Opciones para desarrolladores",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les concepteurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "30": {
+    "source": "settingslib:development_settings_title",
+    "values": {
+     "values": "Developer options",
+     "values-b+es+419": "Opciones para desarrolladores",
+     "values-es": "Opciones para desarrolladores",
+     "values-fr": "Options pour les développeurs",
+     "values-fr-rCA": "Options pour les concepteurs",
+     "values-it": "Opzioni sviluppatore"
+    }
+   },
+   "31": {
+    "source": "settings:developer_options_main_switch_title",
+    "values": {
+     "values": "Use developer options",
+     "values-b+es+419": "Usar opciones para desarrolladores",
+     "values-es": "Usar opciones para desarrolladores",
+     "values-fr": "Utiliser les options pour les développeurs",
+     "values-fr-rCA": "Utiliser les options pour les développeurs",
+     "values-it": "Usa Opzioni sviluppatore"
+    }
+   },
+   "32": {
+    "source": "settings:developer_options_main_switch_title",
+    "values": {
+     "values": "Use developer options",
+     "values-b+es+419": "Usar opciones para desarrolladores",
+     "values-es": "Usar opciones para desarrolladores",
+     "values-fr": "Utiliser les options pour les développeurs",
+     "values-fr-rCA": "Utiliser les options pour les développeurs",
+     "values-it": "Usa Opzioni sviluppatore"
+    }
+   },
+   "33": {
+    "source": "settings:developer_options_main_switch_title",
+    "values": {
+     "values": "Use developer options",
+     "values-b+es+419": "Usar opciones para desarrolladores",
+     "values-es": "Usar opciones para desarrolladores",
+     "values-fr": "Utiliser les options pour les développeurs",
+     "values-fr-rCA": "Utiliser les options pour les développeurs",
+     "values-it": "Usa Opzioni sviluppatore"
+    }
+   },
+   "34": {
+    "source": "settings:developer_options_main_switch_title",
+    "values": {
+     "values": "Use developer options",
+     "values-b+es+419": "Usar opciones para desarrolladores",
+     "values-es": "Usar Opciones para desarrolladores",
+     "values-fr": "Utiliser les options pour les développeurs",
+     "values-fr-rCA": "Utiliser les options pour les développeurs",
+     "values-it": "Usa Opzioni sviluppatore"
+    }
+   },
+   "35": {
+    "source": "settings:developer_options_main_switch_title",
+    "values": {
+     "values": "Use developer options",
+     "values-b+es+419": "Usar opciones para desarrolladores",
+     "values-es": "Usar Opciones para desarrolladores",
+     "values-fr": "Utiliser les options pour les développeurs",
+     "values-fr-rCA": "Utiliser les options pour les développeurs",
+     "values-it": "Usa Opzioni sviluppatore"
+    }
+   },
+   "36": {
+    "source": "settings:developer_options_main_switch_title",
+    "values": {
+     "values": "Use developer options",
+     "values-b+es+419": "Usar opciones para desarrolladores",
+     "values-es": "Usar opciones para desarrolladores",
+     "values-fr": "Utiliser les options pour les développeurs",
+     "values-fr-rCA": "Utiliser les options pour les développeurs",
+     "values-it": "Usa Opzioni sviluppatore"
+    }
+   },
+   "37": {
+    "source": "settings:developer_options_main_switch_title",
+    "values": {
+     "values": "Use developer options",
+     "values-b+es+419": "Usar opciones para desarrolladores",
+     "values-es": "Usar opciones para desarrolladores",
+     "values-fr": "Utiliser les options pour les développeurs",
+     "values-fr-rCA": "Utiliser les options pour les développeurs",
+     "values-it": "Usa Opzioni sviluppatore"
+    }
+   }
+  },
+  "hide_sensitive_content": {
+   "23": {
+    "source": "settings:lock_screen_notifications_summary_hide",
+    "values": {
+     "values": "Hide sensitive notification content",
+     "values-b+es+419": "Ocultar contenido confidencial de notificaciones",
+     "values-es": "Ocultar notificaciones sensibles",
+     "values-fr": "Masquer le contenu des notifications sensibles",
+     "values-fr-rCA": "Masquer le contenu sensible des notifications",
+     "values-it": "Nascondi contenuti sensibili della notifica"
+    }
+   },
+   "24": {
+    "source": "settings:lock_screen_notifications_summary_hide",
+    "values": {
+     "values": "Hide sensitive notification content",
+     "values-b+es+419": "Ocultar contenido confidencial de notificaciones",
+     "values-es": "Ocultar notificaciones sensibles",
+     "values-fr": "Masquer le contenu des notifications sensibles",
+     "values-fr-rCA": "Masquer le contenu sensible des notifications",
+     "values-it": "Nascondi contenuti sensibili della notifica"
+    }
+   },
+   "25": {
+    "source": "settings:lock_screen_notifications_summary_hide",
+    "values": {
+     "values": "Hide sensitive notification content",
+     "values-b+es+419": "Ocultar contenido confidencial de notificaciones",
+     "values-es": "Ocultar notificaciones sensibles",
+     "values-fr": "Masquer le contenu sensible des notifications",
+     "values-fr-rCA": "Masquer le contenu sensible des notifications",
+     "values-it": "Nascondi contenuti sensibili della notifica"
+    }
+   },
+   "26": {
+    "source": "settings:lock_screen_notifications_summary_hide",
+    "values": {
+     "values": "Hide sensitive notification content",
+     "values-b+es+419": "Ocultar contenido confidencial de notificaciones",
+     "values-es": "Ocultar notificaciones sensibles",
+     "values-fr": "Masquer le contenu sensible des notifications",
+     "values-fr-rCA": "Masquer le contenu sensible des notifications",
+     "values-it": "Nascondi contenuti sensibili delle notifiche"
+    }
+   },
+   "27": {
+    "source": "settings:lock_screen_notifications_summary_hide",
+    "values": {
+     "values": "Hide sensitive notification content",
+     "values-b+es+419": "Ocultar contenido confidencial de notificaciones",
+     "values-es": "Ocultar notificaciones sensibles",
+     "values-fr": "Masquer le contenu sensible des notifications",
+     "values-fr-rCA": "Masquer le contenu sensible des notifications",
+     "values-it": "Nascondi contenuti sensibili delle notifiche"
+    }
+   },
+   "28": {
+    "source": "settings:lock_screen_notifications_summary_hide",
+    "values": {
+     "values": "Hide sensitive content",
+     "values-b+es+419": "Ocultar contenido confidencial",
+     "values-es": "Ocultar contenido sensible",
+     "values-fr": "Masquer le contenu sensible",
+     "values-fr-rCA": "Masquer le contenu sensible",
+     "values-it": "Nascondi contenuti sensibili"
+    }
+   }
+  },
+  "immediately": {
+   "23": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "24": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "25": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "26": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "27": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "28": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "29": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "30": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "31": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "32": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "33": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "34": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "35": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "36": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   },
+   "37": {
+    "source": "settings:lock_after_timeout_entries[0]",
+    "values": {
+     "values": "Immediately",
+     "values-b+es+419": "De inmediato",
+     "values-es": "Inmediatamente",
+     "values-fr": "Immédiatement",
+     "values-fr-rCA": "Immédiatement",
+     "values-it": "Immediatamente"
+    }
+   }
+  },
+  "location": {
+   "23": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "24": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "25": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "26": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "27": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "28": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "29": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "30": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "31": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "32": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "33": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "34": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "35": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Localisation",
+     "values-it": "Posizione"
+    }
+   },
+   "36": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Localisation",
+     "values-it": "Posizione"
+    }
+   },
+   "37": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Position",
+     "values-fr-rCA": "Localisation",
+     "values-it": "Posizione"
+    }
+   }
+  },
+  "lock_after_timeout": {
+   "23": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Automatically lock",
+     "values-b+es+419": "Bloquear automáticamente",
+     "values-es": "Bloquear automáticamente",
+     "values-fr": "Verrouiller automatiquement",
+     "values-fr-rCA": "Verrouiller automatiquement",
+     "values-it": "Blocca automaticamente"
+    }
+   },
+   "24": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Automatically lock",
+     "values-b+es+419": "Bloquear automáticamente",
+     "values-es": "Bloquear automáticamente",
+     "values-fr": "Verrouiller automatiquement",
+     "values-fr-rCA": "Verrouiller automatiquement après",
+     "values-it": "Blocca automaticamente"
+    }
+   },
+   "25": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Automatically lock",
+     "values-b+es+419": "Bloquear automáticamente",
+     "values-es": "Bloquear automáticamente",
+     "values-fr": "Verrouiller automatiquement",
+     "values-fr-rCA": "Verrouiller automatiquement après",
+     "values-it": "Blocca automaticamente"
+    }
+   },
+   "26": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Automatically lock",
+     "values-b+es+419": "Bloquear automáticamente",
+     "values-es": "Bloquear automáticamente",
+     "values-fr": "Verrouiller automatiquement",
+     "values-fr-rCA": "Verrouiller automatiquement après",
+     "values-it": "Blocca automaticamente"
+    }
+   },
+   "27": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Automatically lock",
+     "values-b+es+419": "Bloquear automáticamente",
+     "values-es": "Bloquear automáticamente",
+     "values-fr": "Verrouiller automatiquement",
+     "values-fr-rCA": "Verrouiller automatiquement après",
+     "values-it": "Blocca automaticamente"
+    }
+   },
+   "28": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Automatically lock",
+     "values-b+es+419": "Bloquear automáticamente",
+     "values-es": "Bloquear automáticamente",
+     "values-fr": "Verrouiller automatiquement",
+     "values-fr-rCA": "Verrouiller automatiquement après",
+     "values-it": "Blocca automaticamente"
+    }
+   },
+   "29": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Automatically lock",
+     "values-b+es+419": "Bloquear automáticamente",
+     "values-es": "Bloquear automáticamente",
+     "values-fr": "Verrouiller automatiquement",
+     "values-fr-rCA": "Verrouiller automatiquement après",
+     "values-it": "Blocca automaticamente"
+    }
+   },
+   "30": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear al finalizar el tiempo de espera de pantalla",
+     "values-es": "Bloquear tras suspender pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento schermo"
+    }
+   },
+   "31": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear al finalizar el tiempo de espera de pantalla",
+     "values-es": "Bloquear tras suspender pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento schermo"
+    }
+   },
+   "32": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear al finalizar el tiempo de espera de pantalla",
+     "values-es": "Bloquear tras suspender pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento schermo"
+    }
+   },
+   "33": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear al finalizar el tiempo de espera de pantalla",
+     "values-es": "Bloquear tras suspender pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento schermo"
+    }
+   },
+   "34": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear tras tiempo de espera de pantalla",
+     "values-es": "Bloquear tras tiempo de espera de la pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento dello schermo"
+    }
+   },
+   "35": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear tras tiempo de espera de pantalla",
+     "values-es": "Bloquear tras tiempo de espera de la pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento dello schermo"
+    }
+   },
+   "36": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear tras tiempo de espera de pantalla",
+     "values-es": "Bloquear tras tiempo de espera de la pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento dello schermo"
+    }
+   },
+   "37": {
+    "source": "settings:lock_after_timeout",
+    "values": {
+     "values": "Lock after screen timeout",
+     "values-b+es+419": "Bloquear tras tiempo de espera de pantalla",
+     "values-es": "Bloquear tras tiempo de espera de la pantalla",
+     "values-fr": "Verrouiller après la mise en veille",
+     "values-fr-rCA": "Verrouiller après la mise en veille",
+     "values-it": "Blocca dopo lo spegnimento dello schermo"
+    }
+   }
+  },
+  "lock_screen_notifications": {
+   "23": {
+    "source": "settings:lock_screen_notifications_title",
+    "values": {
+     "values": "When device is locked",
+     "values-b+es+419": "Con dispositivo bloqueado",
+     "values-es": "Con dispositivo bloqueado",
+     "values-fr": "Si l'appareil est verrouillé",
+     "values-fr-rCA": "Si l'appareil est verrouillé",
+     "values-it": "Con dispositivo bloccato"
+    }
+   },
+   "24": {
+    "source": "settings:lock_screen_notifications_title",
+    "values": {
+     "values": "On the lock screen",
+     "values-b+es+419": "En la pantalla bloqueada",
+     "values-es": "En la pantalla de bloqueo",
+     "values-fr": "Sur l'écran de verrouillage",
+     "values-fr-rCA": "À l'écran de verrouillage",
+     "values-it": "Nella schermata di blocco"
+    }
+   },
+   "25": {
+    "source": "settings:lock_screen_notifications_title",
+    "values": {
+     "values": "On the lock screen",
+     "values-b+es+419": "En la pantalla bloqueada",
+     "values-es": "En la pantalla de bloqueo",
+     "values-fr": "Sur l'écran de verrouillage",
+     "values-fr-rCA": "À l'écran de verrouillage",
+     "values-it": "Nella schermata di blocco"
+    }
+   },
+   "26": {
+    "source": "settings:lock_screen_notifications_title",
+    "values": {
+     "values": "On the lock screen",
+     "values-b+es+419": "En la pantalla bloqueada",
+     "values-es": "En la pantalla de bloqueo",
+     "values-fr": "Sur l'écran de verrouillage",
+     "values-fr-rCA": "À l'écran de verrouillage",
+     "values-it": "Sulla schermata di blocco"
+    }
+   },
+   "27": {
+    "source": "settings:lock_screen_notifications_title",
+    "values": {
+     "values": "On the lock screen",
+     "values-b+es+419": "En la pantalla bloqueada",
+     "values-es": "En la pantalla de bloqueo",
+     "values-fr": "Sur l'écran de verrouillage",
+     "values-fr-rCA": "À l'écran de verrouillage",
+     "values-it": "Sulla schermata di blocco"
+    }
+   },
+   "28": {
+    "source": "settings:lock_screen_notifications_title",
+    "values": {
+     "values": "On lock screen",
+     "values-b+es+419": "En la pantalla bloqueada",
+     "values-es": "En la pantalla de bloqueo",
+     "values-fr": "Sur l'écran de verrouillage",
+     "values-fr-rCA": "Sur l'écran de verrouillage",
+     "values-it": "Nella schermata di blocco"
+    }
+   }
+  },
+  "lockdown": {
+   "28": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloquear",
+     "values-fr": "Verrouillé",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "29": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo seguro",
+     "values-fr": "Verrouillé",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "30": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo seguro",
+     "values-fr": "Verrouillé",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "31": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo de seguridad",
+     "values-fr": "Verrouillé",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "32": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo de seguridad",
+     "values-fr": "Verrouillé",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "33": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo de seguridad",
+     "values-fr": "Verrouiller",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "34": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo de seguridad",
+     "values-fr": "Verrouiller",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "35": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo de seguridad",
+     "values-fr": "Verrouiller",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "36": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo de seguridad",
+     "values-fr": "Verrouiller",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   },
+   "37": {
+    "source": "framework:global_action_lockdown",
+    "values": {
+     "values": "Lockdown",
+     "values-b+es+419": "Bloqueo",
+     "values-es": "Bloqueo de seguridad",
+     "values-fr": "Verrouiller",
+     "values-fr-rCA": "Verrouillage",
+     "values-it": "Blocco"
+    }
+   }
+  },
+  "lockdown_option": {
+   "28": {
+    "source": "settings:lockdown_settings_title",
+    "values": {
+     "values": "Show lockdown option",
+     "values-b+es+419": "Mostrar opción de bloqueo",
+     "values-es": "Mostrar opción de bloqueo",
+     "values-fr": "Afficher l'option de verrouillage",
+     "values-fr-rCA": "Afficher l'option de verrouillage",
+     "values-it": "Mostra opzione di blocco"
+    }
+   },
+   "29": {
+    "source": "settings:lockdown_settings_title",
+    "values": {
+     "values": "Show lockdown option",
+     "values-b+es+419": "Mostrar opción de bloqueo",
+     "values-es": "Mostrar opción de bloqueo de seguridad",
+     "values-fr": "Afficher l'option de blocage",
+     "values-fr-rCA": "Afficher l'option de verrouillage",
+     "values-it": "Mostra opzione di blocco"
+    }
+   },
+   "30": {
+    "source": "settings:lockdown_settings_title",
+    "values": {
+     "values": "Show lockdown option",
+     "values-b+es+419": "Mostrar opción de bloqueo",
+     "values-es": "Mostrar opción de bloqueo de seguridad",
+     "values-fr": "Afficher l'option de blocage",
+     "values-fr-rCA": "Afficher l'option de verrouillage",
+     "values-it": "Mostra opzione di blocco"
+    }
+   }
+  },
+  "microphone": {
+   "23": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "24": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "25": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "26": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "27": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "28": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "29": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "30": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "31": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "32": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "33": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Microphone",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "34": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Micro",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "35": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Micro",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "36": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Micro",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   },
+   "37": {
+    "source": "framework:permgrouplab_microphone",
+    "values": {
+     "values": "Microphone",
+     "values-b+es+419": "Micrófono",
+     "values-es": "Micrófono",
+     "values-fr": "Micro",
+     "values-fr-rCA": "Microphone",
+     "values-it": "Microfono"
+    }
+   }
+  },
+  "permissions": {
+   "23": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Permissions",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "24": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Permissions",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "25": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Permissions",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "26": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Permissions",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "27": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "28": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "29": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "30": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "31": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "32": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "33": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "34": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "35": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "36": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   },
+   "37": {
+    "source": "settings:permissions_label",
+    "values": {
+     "values": "Permissions",
+     "values-b+es+419": "Permisos",
+     "values-es": "Permisos",
+     "values-fr": "Autorisations",
+     "values-fr-rCA": "Autorisations",
+     "values-it": "Autorizzazioni"
+    }
+   }
+  },
+  "power_button_instantly_locks": {
+   "23": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Bloquear al encender",
+     "values-es": "Bloquear al encender",
+     "values-fr": "Verr. instantané avec Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto MARCHE-ARRÊT",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "24": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear al encender",
+     "values-fr": "Verr. instantané avec Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto MARCHE-ARRÊT",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "25": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear al encender",
+     "values-fr": "Verr. instantané avec Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto MARCHE-ARRÊT",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "26": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear al encender",
+     "values-fr": "Verr. instantané avec Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto MARCHE-ARRÊT",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "27": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear al encender",
+     "values-fr": "Verr. instantané avec Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "28": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear al encender/apagar",
+     "values-fr": "Verr. instantané avec Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "29": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear con botón de apagado",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "30": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear con botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "31": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear con botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "32": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear con botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "33": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Botón de encendido bloquea",
+     "values-es": "Bloquear con botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "34": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Bloquear con botón de encendido",
+     "values-es": "Bloquear con botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "35": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Bloquear con botón de encendido",
+     "values-es": "Bloquear con botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto avec Marche/Arrêt",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "36": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Bloquear con botón de encendido",
+     "values-es": "Bloquear instantáneamente con botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. auto par l'interrupteur",
+     "values-it": "Blocca con tasto accensione"
+    }
+   },
+   "37": {
+    "source": "settings:lockpattern_settings_enable_power_button_instantly_locks",
+    "values": {
+     "values": "Power button instantly locks",
+     "values-b+es+419": "Bloquear con botón de encendido",
+     "values-es": "Bloquear al instante con el botón de encendido",
+     "values-fr": "Verrouiller instantanément avec le bouton Marche/Arrêt",
+     "values-fr-rCA": "Verr. autom. par l'interrupteur",
+     "values-it": "Blocca con tasto accensione"
+    }
+   }
+  },
+  "scanning": {
+   "23": {
+    "source": "settings:location_scanning_screen_title",
+    "values": {
+     "values": "Scanning",
+     "values-b+es+419": "Analizando",
+     "values-es": "Buscando",
+     "values-fr": "Recherche",
+     "values-fr-rCA": "Analyse en cours…",
+     "values-it": "Ricerca"
+    }
+   },
+   "24": {
+    "source": "settings:location_scanning_screen_title",
+    "values": {
+     "values": "Scanning",
+     "values-b+es+419": "Analizando",
+     "values-es": "Buscando",
+     "values-fr": "Recherche",
+     "values-fr-rCA": "Analyse en cours…",
+     "values-it": "Ricerca"
+    }
+   },
+   "25": {
+    "source": "settings:location_scanning_screen_title",
+    "values": {
+     "values": "Scanning",
+     "values-b+es+419": "Buscando",
+     "values-es": "Buscando",
+     "values-fr": "Recherche",
+     "values-fr-rCA": "Analyse en cours…",
+     "values-it": "Ricerca"
+    }
+   },
+   "26": {
+    "source": "settings:location_scanning_screen_title",
+    "values": {
+     "values": "Scanning",
+     "values-b+es+419": "Buscando",
+     "values-es": "Búsqueda",
+     "values-fr": "Recherche",
+     "values-fr-rCA": "Recherche",
+     "values-it": "Ricerca"
+    }
+   },
+   "27": {
+    "source": "settings:location_scanning_screen_title",
+    "values": {
+     "values": "Scanning",
+     "values-b+es+419": "Buscando",
+     "values-es": "Búsqueda",
+     "values-fr": "Recherche",
+     "values-fr-rCA": "Recherche",
+     "values-it": "Ricerca"
+    }
+   }
+  },
+  "screen_timeout": {
+   "23": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Sleep",
+     "values-b+es+419": "Suspender",
+     "values-es": "Suspender después de",
+     "values-fr": "Veille",
+     "values-fr-rCA": "Veille",
+     "values-it": "Sospensione"
+    }
+   },
+   "24": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Sleep",
+     "values-b+es+419": "Suspender",
+     "values-es": "Suspender después de",
+     "values-fr": "Veille",
+     "values-fr-rCA": "Veille",
+     "values-it": "Sospensione"
+    }
+   },
+   "25": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Sleep",
+     "values-b+es+419": "Suspender",
+     "values-es": "Suspender después de",
+     "values-fr": "Veille",
+     "values-fr-rCA": "Veille",
+     "values-it": "Sospensione"
+    }
+   },
+   "26": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Sleep",
+     "values-b+es+419": "Suspender",
+     "values-es": "Suspender después de",
+     "values-fr": "Veille",
+     "values-fr-rCA": "Veille",
+     "values-it": "Sospensione"
+    }
+   },
+   "27": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Sleep",
+     "values-b+es+419": "Suspender",
+     "values-es": "Suspender después de",
+     "values-fr": "Veille",
+     "values-fr-rCA": "Veille",
+     "values-it": "Sospensione"
+    }
+   },
+   "28": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Sleep",
+     "values-b+es+419": "Suspender",
+     "values-es": "Suspender después de",
+     "values-fr": "Délai avant veille",
+     "values-fr-rCA": "Veille",
+     "values-it": "Sospensione"
+    }
+   },
+   "29": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera para suspender la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Mise en veille de l'écran",
+     "values-it": "Spegnimento schermo"
+    }
+   },
+   "30": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Mise en veille de l'écran",
+     "values-it": "Spegnimento schermo"
+    }
+   },
+   "31": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Mise en veille de l'écran",
+     "values-it": "Spegnimento schermo"
+    }
+   },
+   "32": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Mise en veille de l'écran",
+     "values-it": "Spegnimento schermo"
+    }
+   },
+   "33": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Mise en veille de l'écran",
+     "values-it": "Spegnimento schermo"
+    }
+   },
+   "34": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Mise en veille de l'écran",
+     "values-it": "Spegnimento dello schermo"
+    }
+   },
+   "35": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Mise en veille de l'écran",
+     "values-it": "Spegnimento dello schermo"
+    }
+   },
+   "36": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Délai de mise en veille de l'écran",
+     "values-it": "Spegnimento dello schermo"
+    }
+   },
+   "37": {
+    "source": "settings:screen_timeout",
+    "values": {
+     "values": "Screen timeout",
+     "values-b+es+419": "Tiempo de espera de la pantalla",
+     "values-es": "Tiempo de espera de la pantalla",
+     "values-fr": "Délai de mise en veille de l'écran",
+     "values-fr-rCA": "Délai de mise en veille de l'écran",
+     "values-it": "Spegnimento dello schermo"
+    }
+   }
+  },
+  "sensitive_notifications": {
+   "29": {
+    "source": "settings:lock_screen_notifs_redact",
+    "values": {
+     "values": "Sensitive notifications",
+     "values-b+es+419": "Notificaciones confidenciales",
+     "values-es": "Notificaciones sensibles",
+     "values-fr": "Notifications de contenu sensible",
+     "values-fr-rCA": "Notifications sensibles",
+     "values-it": "Notifiche sensibili"
+    }
+   },
+   "30": {
+    "source": "settings:lock_screen_notifs_redact",
+    "values": {
+     "values": "Sensitive notifications",
+     "values-b+es+419": "Notificaciones confidenciales",
+     "values-es": "Notificaciones sensibles",
+     "values-fr": "Notifications de contenu sensible",
+     "values-fr-rCA": "Notifications sensibles",
+     "values-it": "Notifiche sensibili"
+    }
+   },
+   "31": {
+    "source": "settings:lock_screen_notifs_redact",
+    "values": {
+     "values": "Sensitive notifications",
+     "values-b+es+419": "Notificaciones sensibles",
+     "values-es": "Notificaciones sensibles",
+     "values-fr": "Notifications sensibles",
+     "values-fr-rCA": "Notifications sensibles",
+     "values-it": "Notifiche sensibili"
+    }
+   },
+   "32": {
+    "source": "settings:lock_screen_notifs_redact",
+    "values": {
+     "values": "Sensitive notifications",
+     "values-b+es+419": "Notificaciones sensibles",
+     "values-es": "Notificaciones sensibles",
+     "values-fr": "Notifications sensibles",
+     "values-fr-rCA": "Notifications sensibles",
+     "values-it": "Notifiche sensibili"
+    }
+   },
+   "33": {
+    "source": "settings:lock_screen_notifs_redact",
+    "values": {
+     "values": "Sensitive notifications",
+     "values-b+es+419": "Notificaciones sensibles",
+     "values-es": "Notificaciones sensibles",
+     "values-fr": "Notifications sensibles",
+     "values-fr-rCA": "Notifications sensibles",
+     "values-it": "Notifiche sensibili"
+    }
+   },
+   "34": {
+    "source": "settings:lock_screen_notifs_redact",
+    "values": {
+     "values": "Sensitive notifications",
+     "values-b+es+419": "Notificaciones sensibles",
+     "values-es": "Notificaciones sensibles",
+     "values-fr": "Notifications sensibles",
+     "values-fr-rCA": "Notifications sensibles",
+     "values-it": "Notifiche sensibili"
+    }
+   },
+   "35": {
+    "source": "settings:lock_screen_notifs_redact",
+    "values": {
+     "values": "Sensitive notifications",
+     "values-b+es+419": "Notificaciones sensibles",
+     "values-es": "Notificaciones sensibles",
+     "values-fr": "Notifications sensibles",
+     "values-fr-rCA": "Notifications sensibles",
+     "values-it": "Notifiche sensibili"
+    }
+   },
+   "36": {
+    "source": "settings:lock_screen_notification_show_sensitive_content_title",
+    "values": {
+     "values": "Show sensitive content",
+     "values-b+es+419": "Mostrar contenido sensible",
+     "values-es": "Mostrar contenido sensible",
+     "values-fr": "Afficher le contenu sensible",
+     "values-fr-rCA": "Afficher le contenu sensible",
+     "values-it": "Mostra contenuti sensibili"
+    }
+   },
+   "37": {
+    "source": "settings:lock_screen_notification_show_sensitive_content_title",
+    "values": {
+     "values": "Show sensitive content",
+     "values-b+es+419": "Mostrar contenido sensible",
+     "values-es": "Mostrar contenido sensible",
+     "values-fr": "Afficher le contenu sensible",
+     "values-fr-rCA": "Afficher le contenu sensible",
+     "values-it": "Mostra contenuti sensibili"
+    }
+   }
+  },
+  "use_location": {
+   "23": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "24": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "25": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "26": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "27": {
+    "source": "settings:location_settings_title",
+    "values": {
+     "values": "Location",
+     "values-b+es+419": "Ubicación",
+     "values-es": "Ubicación",
+     "values-fr": "Localisation",
+     "values-fr-rCA": "Position",
+     "values-it": "Geolocalizzazione"
+    }
+   },
+   "28": {
+    "source": "settings:location_settings_master_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Utilizar la ubicación",
+     "values-fr": "Utiliser ma position",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa posizione"
+    }
+   },
+   "29": {
+    "source": "settings:location_settings_master_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Utilizar ubicación",
+     "values-fr": "Utiliser ma position",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa geolocalizzazione"
+    }
+   },
+   "30": {
+    "source": "settings:location_settings_master_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser ma position",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa geolocalizzazione"
+    }
+   },
+   "31": {
+    "source": "settings:location_settings_primary_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser la position",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa posizione"
+    }
+   },
+   "32": {
+    "source": "settings:location_settings_primary_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser la position",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa posizione"
+    }
+   },
+   "33": {
+    "source": "settings:location_settings_primary_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser la localisation",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa geolocalizzazione"
+    }
+   },
+   "34": {
+    "source": "settings:location_settings_primary_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser la localisation",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa posizione"
+    }
+   },
+   "35": {
+    "source": "settings:location_settings_primary_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser la localisation",
+     "values-fr-rCA": "Utiliser ma position",
+     "values-it": "Usa posizione"
+    }
+   },
+   "36": {
+    "source": "settings:location_settings_primary_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser la localisation",
+     "values-fr-rCA": "Utiliser la localisation",
+     "values-it": "Usa posizione"
+    }
+   },
+   "37": {
+    "source": "settings:location_settings_primary_switch_title",
+    "values": {
+     "values": "Use location",
+     "values-b+es+419": "Usar ubicación",
+     "values-es": "Usar ubicación",
+     "values-fr": "Utiliser la localisation",
+     "values-fr-rCA": "Utiliser la localisation",
+     "values-it": "Usa posizione"
+    }
+   }
+  },
+  "uwb": {
+   "31": {
+    "source": "settings:uwb_settings_title",
+    "values": {
+     "values": "Ultra-Wideband (UWB)",
+     "values-b+es+419": "Ultra Wideband (UWB)",
+     "values-es": "Banda ultraancha",
+     "values-fr": "Ultra-wideband (UWB)",
+     "values-fr-rCA": "Bande ultralarge (BUL)",
+     "values-it": "UWB (Ultra-WideBand)"
+    }
+   },
+   "32": {
+    "source": "settings:uwb_settings_title",
+    "values": {
+     "values": "Ultra-Wideband (UWB)",
+     "values-b+es+419": "Ultra Wideband (UWB)",
+     "values-es": "Banda ultraancha",
+     "values-fr": "Ultra-wideband (UWB)",
+     "values-fr-rCA": "Bande ultralarge (BUL)",
+     "values-it": "UWB (Ultra-WideBand)"
+    }
+   },
+   "33": {
+    "source": "settings:uwb_settings_title",
+    "values": {
+     "values": "Ultra-Wideband (UWB)",
+     "values-b+es+419": "Ultra Wideband (UWB)",
+     "values-es": "Banda ultraancha",
+     "values-fr": "Ultra-wideband (UWB)",
+     "values-fr-rCA": "Bande ultralarge (BUL)",
+     "values-it": "UWB (Ultra-WideBand)"
+    }
+   },
+   "34": {
+    "source": "settings:uwb_settings_title",
+    "values": {
+     "values": "Ultra-Wideband (UWB)",
+     "values-b+es+419": "Banda ultraancha (UWB)",
+     "values-es": "Banda ultraancha (UWB)",
+     "values-fr": "Bande ultralarge (UWB)",
+     "values-fr-rCA": "Bande ultralarge (BUL)",
+     "values-it": "UWB (Ultra-WideBand)"
+    }
+   },
+   "35": {
+    "source": "settings:uwb_settings_title",
+    "values": {
+     "values": "Ultra-Wideband (UWB)",
+     "values-b+es+419": "Banda ultraancha (UWB)",
+     "values-es": "Banda ultraancha (UWB)",
+     "values-fr": "Bande ultralarge (UWB)",
+     "values-fr-rCA": "Bande ultralarge (BUL)",
+     "values-it": "UWB (Ultra-WideBand)"
+    }
+   },
+   "36": {
+    "source": "settings:uwb_settings_title",
+    "values": {
+     "values": "Ultra-Wideband (UWB)",
+     "values-b+es+419": "Banda ultraancha (UWB)",
+     "values-es": "Banda ultraancha (UWB)",
+     "values-fr": "Bande ultralarge (UWB)",
+     "values-fr-rCA": "Bande ultralarge (BUL)",
+     "values-it": "UWB (Ultra-WideBand)"
+    }
+   },
+   "37": {
+    "source": "settings:uwb_settings_title",
+    "values": {
+     "values": "Ultra-Wideband (UWB)",
+     "values-b+es+419": "Banda ultraancha (UWB)",
+     "values-es": "Banda ultraancha (UWB)",
+     "values-fr": "Bande ultralarge (UWB)",
+     "values-fr-rCA": "Bande ultralarge (BUL)",
+     "values-it": "UWB (Ultra-WideBand)"
+    }
+   }
+  },
+  "wifi_scanning": {
+   "23": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de redes Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "24": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de redes Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "25": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de redes Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "26": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de redes Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "27": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de redes Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "28": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de redes Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Scansione di reti Wi-Fi"
+    }
+   },
+   "29": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "30": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "31": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "32": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "33": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "34": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "35": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "36": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   },
+   "37": {
+    "source": "settings:location_scanning_wifi_always_scanning_title",
+    "values": {
+     "values": "Wi‑Fi scanning",
+     "values-b+es+419": "Búsqueda de Wi‑Fi",
+     "values-es": "Búsqueda de redes Wi‑Fi",
+     "values-fr": "Recherche Wi‑Fi",
+     "values-fr-rCA": "Recherche de réseaux Wi-Fi",
+     "values-it": "Ricerca di reti Wi-Fi"
+    }
+   }
+  }
+ },
+ "versions": {
+  "23": {
+   "commits": {
+    "platform/frameworks/base": "cac6285b48e88e118f69992d5c97d56163b6274c",
+    "platform/packages/apps/Settings": "3bd97e21a33d037a0126aaa0519b5316b2c6756e"
+   },
+   "tag": "android-6.0.1_r81"
+  },
+  "24": {
+   "commits": {
+    "platform/frameworks/base": "0f492b9e4100bedd355d27f66f537054ff501307",
+    "platform/packages/apps/Settings": "6f97abb54d0d52275a85667458539509ef54060a"
+   },
+   "tag": "android-7.0.0_r36"
+  },
+  "25": {
+   "commits": {
+    "platform/frameworks/base": "8fe116528f1caf04f1a1edd07ec054cf463cc985",
+    "platform/packages/apps/Settings": "73067cf10ac93d1cbbb1e4d7932b97b07e8184d0"
+   },
+   "tag": "android-7.1.2_r39"
+  },
+  "26": {
+   "commits": {
+    "platform/frameworks/base": "8681f659527298643ed5d86d37bce9115d63ff33",
+    "platform/packages/apps/Settings": "0f14c4debcca902439ab472a9790129599764063"
+   },
+   "tag": "android-8.0.0_r51"
+  },
+  "27": {
+   "commits": {
+    "platform/frameworks/base": "7e7ea0991020d15cdb69c5da933c282c92f884ef",
+    "platform/packages/apps/Settings": "77016f3005c73412b5c0f244da01fb9a3151b1c5"
+   },
+   "tag": "android-8.1.0_r81"
+  },
+  "28": {
+   "commits": {
+    "platform/frameworks/base": "ad31dbbdcd76091d7d2d1fc6c863ee17c3bfe87d",
+    "platform/packages/apps/Settings": "67c624c4fedfcea0d068aac6692f7fdabf0afd34"
+   },
+   "tag": "android-9.0.0_r61"
+  },
+  "29": {
+   "commits": {
+    "platform/frameworks/base": "dff3deab5d25f8bbfd49abfb423043c9be47b7db",
+    "platform/packages/apps/Settings": "7e2147bc3f397f194bcf66e5ce1a8a3b245b2ddf"
+   },
+   "tag": "android-10.0.0_r47"
+  },
+  "30": {
+   "commits": {
+    "platform/frameworks/base": "1d9b9ab57d844b18b3b1b4297725141e7788109b",
+    "platform/packages/apps/Settings": "72c60f0d6a869158943961a1d8b2d1d4539a32e2"
+   },
+   "tag": "android-11.0.0_r48"
+  },
+  "31": {
+   "commits": {
+    "platform/frameworks/base": "9ea17a554d1cb8c895ac0fa3c1b3513309817d69",
+    "platform/packages/apps/Settings": "34882155475fa1096599028e9e17fe26dfc5bae8"
+   },
+   "tag": "android-12.0.0_r34"
+  },
+  "32": {
+   "commits": {
+    "platform/frameworks/base": "8fbdc326cfd7bb7f2b617f31802c733f56014491",
+    "platform/packages/apps/Settings": "86da788df680d10e6be67e260e9a665e4c595e0a"
+   },
+   "tag": "android-12.1.0_r27"
+  },
+  "33": {
+   "commits": {
+    "platform/frameworks/base": "ea9788d42ab1bac9735e9729b382e20389402fa1",
+    "platform/packages/apps/Settings": "7a78226dedbc7ab51a768c5f8d1b59b7785eea47"
+   },
+   "tag": "android-13.0.0_r84"
+  },
+  "34": {
+   "commits": {
+    "platform/frameworks/base": "e0bc3c7701a52f8c9bdf67adb7353312c48e5aff",
+    "platform/packages/apps/Settings": "a4b92abd2a4741d586468b5b487eeb3f17653028"
+   },
+   "tag": "android-14.0.0_r75"
+  },
+  "35": {
+   "commits": {
+    "platform/frameworks/base": "396d32905ded85c082232bc510b525c9e372e585",
+    "platform/packages/apps/Settings": "d56148b315549a7f9759e32565cff83cc9bcc3c1"
+   },
+   "tag": "android-15.0.0_r36"
+  },
+  "36": {
+   "commits": {
+    "platform/frameworks/base": "45034f0663f960d9ee5fb0a101a4732b71f6e2f4",
+    "platform/packages/apps/Settings": "f6ec09afb00fb635e247687e032c39ed0c1ec21b"
+   },
+   "tag": "android-16.0.0_r4"
+  },
+  "37": {
+   "commits": {
+    "platform/frameworks/base": "008444ab4b0b846a884dcbe6de97d8d5cd4e7451",
+    "platform/packages/apps/Settings": "b4105a769c098f3a9e80f4f97487cde1118c9ffd"
+   },
+   "tag": "android-17.0.0_r2"
+  }
+ }
+}

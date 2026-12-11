@@ -2,7 +2,9 @@ package app.protestmode.ui
 
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalResources
 import app.protestmode.R
 import app.protestmode.exposure.ExposureStatus
 import app.protestmode.setting.ExposureLabel
@@ -10,6 +12,7 @@ import app.protestmode.setting.RiskLevel
 import app.protestmode.setting.SettingCatalog
 import app.protestmode.setting.SettingCategory
 import app.protestmode.setting.SettingState
+import app.protestmode.setting.TextRes
 import app.protestmode.setting.labelRes
 import app.protestmode.ui.theme.LocalStatusColors
 
@@ -49,11 +52,10 @@ fun ExposureLabel.titleRes() = when (this) {
     ExposureLabel.ACTIVITY_HISTORY -> R.string.label_activity_history
 }
 
-@StringRes
-fun SettingRow.stateRes() = when {
-    state == SettingState.UNKNOWN && confirmed -> guidance?.confirmedLabelRes ?: R.string.setting_state_confirmed
-    state == SettingState.UNKNOWN -> guidance?.unknownLabelRes ?: SettingCatalog[id].labelRes(state)
-    else -> SettingCatalog[id].labelRes(state)
+fun SettingRow.stateText(): TextRes = when {
+    state == SettingState.UNKNOWN && confirmed -> guidance?.confirmedLabel ?: TextRes(R.string.setting_state_confirmed)
+    state == SettingState.UNKNOWN -> TextRes(guidance?.unknownLabelRes ?: SettingCatalog[id].labelRes(state))
+    else -> TextRes(SettingCatalog[id].labelRes(state))
 }
 
 @StringRes
@@ -70,14 +72,18 @@ fun SettingRow.whyRes(): Int? = when (status) {
     RowStatus.EXPOSED -> guidance?.whyRes ?: SettingCatalog[id].whyRes
 }
 
-@StringRes
-fun SettingRow.instructionRes() = guidance?.instructionRes ?: SettingCatalog[id].instructionRes
+fun SettingRow.instruction(): TextRes = guidance?.instruction ?: SettingCatalog[id].instruction
+
+/** A string resource with the names of Android settings it quotes filled in. */
+@Composable
+@ReadOnlyComposable
+fun stringResource(text: TextRes): String = text.resolve(LocalResources.current)
 
 @StringRes
 fun SettingRow.confirmRes() = guidance?.confirmRes ?: R.string.action_confirm
 
 /** Protected only as long as the user does what they confirmed: shown with a grey mark. */
-val SettingRow.dependsOnUser get() = isProtected && confirmed && guidance?.confirmedLabelRes != null
+val SettingRow.dependsOnUser get() = isProtected && confirmed && guidance?.confirmedLabel != null
 
 /** The advice is a gesture to learn, not a settings screen to open. */
 val SettingRow.isGesture get() = guidance?.opensSettings == false

@@ -37,7 +37,7 @@ Get your phone ready for a protest: limit tracking and protect your anonymity.
 Help is welcome.
 
 - **Report a bug or suggest an idea:** [open an issue](https://github.com/Protest-Mode/protest-mode/issues).
-- **Improve a translation:** app texts are in `app/src/main/res/values-*/strings.xml`, store texts in `fastlane/metadata/android/`.
+- **Improve a translation:** app texts are in `app/src/main/res/values-*/strings.xml`, store texts in `fastlane/metadata/android/`. The names of Android settings quoted in the texts come from AOSP: they are listed in `config/aosp-labels.toml` and copied by `scripts/aosp-labels.py`, every month.
 - **Change the code:** open the project in Android Studio, or build it from a terminal:
 
 ```sh

@@ -1,0 +1,1 @@
+Supporto della modalità Blocco. Nomi delle impostazioni più precisi.

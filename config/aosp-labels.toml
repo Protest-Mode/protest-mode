@@ -1,0 +1,115 @@
+# Names of Android settings quoted by the app, copied from AOSP by scripts/aosp-labels.py.
+# The script writes app/src/main/res-aosp/values*/aosp_labels.xml (resources named aosp_<label>) and
+# config/aosp-labels.lock.json. Edit this file, never the generated ones.
+
+# AOSP release tag read for each API level. Tags never move, so the output is reproducible.
+# `scripts/aosp-labels.py --discover` moves each one to its latest revision and adds new versions.
+[versions]
+23 = "android-6.0.1_r81"
+24 = "android-7.0.0_r36"
+25 = "android-7.1.2_r39"
+26 = "android-8.0.0_r51"
+27 = "android-8.1.0_r81"
+28 = "android-9.0.0_r61"
+29 = "android-10.0.0_r47"
+30 = "android-11.0.0_r48"
+31 = "android-12.0.0_r34"
+32 = "android-12.1.0_r27"
+33 = "android-13.0.0_r84"
+34 = "android-14.0.0_r75"
+35 = "android-15.0.0_r36"
+36 = "android-16.0.0_r4"
+37 = "android-17.0.0_r2"
+
+# App resource directory = AOSP resource directory it is copied from.
+[locales]
+"values" = "values"
+"values-fr" = "values-fr"
+"values-fr-rCA" = "values-fr-rCA"
+"values-es" = "values-es"
+"values-b+es+419" = "values-es-rUS"
+"values-it" = "values-it"
+
+# Each label lists its AOSP sources as "<repo>:<string name>"; at each API level the first one that
+# exists is used. min_api and max_api bound the versions where the label is shown: outside them, the
+# resource keeps the value of the nearest bound.
+
+[labels.lockdown]
+sources = ["framework:global_action_lockdown"]
+min_api = 28
+
+[labels.lockdown_option]
+sources = ["settings:lockdown_settings_title"]
+min_api = 28
+max_api = 30
+
+[labels.screen_timeout]
+sources = ["settings:screen_timeout"]
+
+[labels.lock_after_timeout]
+sources = ["settings:lock_after_timeout"]
+
+[labels.power_button_instantly_locks]
+sources = ["settings:lockpattern_settings_enable_power_button_instantly_locks"]
+
+# Android 6 to 8 have no "Use location" switch: the screen is then named.
+[labels.use_location]
+sources = [
+    "settings:location_settings_primary_switch_title",
+    "settings:location_settings_master_switch_title",
+    "settings:location_settings_title",
+]
+
+[labels.location]
+sources = ["settings:location_settings_title"]
+
+[labels.scanning]
+sources = ["settings:location_scanning_screen_title"]
+max_api = 27
+
+[labels.wifi_scanning]
+sources = ["settings:location_scanning_wifi_always_scanning_title"]
+
+[labels.bluetooth_scanning]
+sources = ["settings:location_scanning_bluetooth_always_scanning_title"]
+
+[labels.lock_screen_notifications]
+sources = ["settings:lock_screen_notifications_title"]
+max_api = 28
+
+[labels.hide_sensitive_content]
+sources = ["settings:lock_screen_notifications_summary_hide"]
+max_api = 28
+
+[labels.sensitive_notifications]
+sources = [
+    "settings:lock_screen_notification_show_sensitive_content_title",
+    "settings:lock_screen_notifs_redact",
+]
+min_api = 29
+
+# Android 6 to 11 have no "Use developer options" switch: the screen is then named.
+[labels.developer_options]
+sources = [
+    "settings:developer_options_main_switch_title",
+    "settingslib:development_settings_title",
+    "settings:development_settings_title",
+]
+
+[labels.connection_preferences]
+sources = ["settings:connected_device_connections_title"]
+min_api = 31
+
+[labels.uwb]
+sources = ["settings:uwb_settings_title"]
+min_api = 31
+
+[labels.permissions]
+sources = ["settings:permissions_label"]
+
+[labels.microphone]
+sources = ["framework:permgrouplab_microphone"]
+
+# The first choice of "Lock after screen timeout".
+[labels.immediately]
+sources = ["settings:lock_after_timeout_entries[0]"]

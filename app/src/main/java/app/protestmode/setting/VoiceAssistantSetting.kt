@@ -23,7 +23,8 @@ object VoiceAssistantSetting : Setting {
     override val iconRes = R.drawable.ic_mic
     override val whyRes = R.string.why_voice_assistant
     override val actionRes = R.string.target_block
-    override val instructionRes = R.string.instruction_voice_assistant
+    override val instruction =
+        TextRes(R.string.instruction_voice_assistant, listOf(R.string.aosp_permissions, R.string.aosp_microphone))
     override val onLabelRes = R.string.state_mic_allowed
     override val offLabelRes = R.string.state_mic_blocked
 

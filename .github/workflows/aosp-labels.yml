@@ -1,0 +1,83 @@
+name: AOSP labels
+
+# Once a month, copies the names Android gives to its settings from the latest AOSP tags
+# (scripts/aosp-labels.py --discover) and opens a pull request when one of them changed.
+# It needs "Allow GitHub Actions to create and approve pull requests" (organization and repository).
+# GitHub turns scheduled workflows off after 60 days without a commit on a public repository:
+# turn it back on from the Actions tab, or run it by hand.
+
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aosp-labels
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      BRANCH: aosp-labels/update
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Read AOSP
+        run: python3 -I scripts/aosp-labels.py --discover --summary "$RUNNER_TEMP/summary.md"
+
+      - name: Look for changes
+        id: diff
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "The AOSP labels are up to date."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git status --short
+          fi
+
+      - if: steps.diff.outputs.changed == 'true'
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - if: steps.diff.outputs.changed == 'true'
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      # A pull request opened with GITHUB_TOKEN does not start the CI workflow: check here instead.
+      - name: Check the new labels
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" > /dev/null
+          python3 -I scripts/aosp-labels.py --check
+          ./gradlew --console=plain ktlintCheck lintDebug testDebugUnitTest
+
+      - name: Open or update the pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add config app/src/main/res-aosp
+          git commit -q -m "Update the AOSP labels"
+          git push -q --force origin "$BRANCH"
+          {
+            echo "Labels copied from AOSP by \`scripts/aosp-labels.py --discover\`."
+            echo
+            cat "$RUNNER_TEMP/summary.md"
+          } > "$RUNNER_TEMP/body.md"
+          if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --head "$BRANCH" --title "Update the AOSP labels" --body-file "$RUNNER_TEMP/body.md"
+          fi

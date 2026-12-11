@@ -5,11 +5,14 @@ import androidx.test.core.app.ApplicationProvider
 import app.protestmode.exposure.ExposureStatus
 import app.protestmode.setting.SettingId
 import app.protestmode.setting.SettingState
+import app.protestmode.setting.TextRes
 import app.protestmode.setting.protectiveState
 
 internal val testContext: Context get() = ApplicationProvider.getApplicationContext()
 
 internal fun text(id: Int, vararg args: Any): String = testContext.getString(id, *args)
+
+internal fun text(text: TextRes): String = text.resolve(testContext.resources)
 
 internal fun protectedRow(id: SettingId) = SettingRow(id, id.protectiveState, confirmed = false)
 

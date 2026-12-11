@@ -16,7 +16,7 @@ object DeviceNameSetting : Setting {
     override val iconRes = R.drawable.ic_smartphone
     override val whyRes = R.string.why_device_name
     override val actionRes = R.string.target_change
-    override val instructionRes = R.string.instruction_device_name
+    override val instruction = TextRes(R.string.instruction_device_name)
     override val onLabelRes = R.string.state_personal
     override val offLabelRes = R.string.state_generic
     override val unknownLabelRes = R.string.state_to_check

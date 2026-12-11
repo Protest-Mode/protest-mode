@@ -28,7 +28,7 @@ class SettingCatalogTest {
     fun everySettingHasTextAndIcon() {
         SettingCatalog.all.forEach { setting ->
             assertTrue(context.getString(setting.titleRes).isNotBlank())
-            setting.instructionRes?.let { assertTrue(context.getString(it).isNotBlank()) }
+            assertTrue(setting.instruction.resolve(context.resources).isNotBlank())
             assertTrue(context.resources.getResourceName(setting.iconRes).contains("drawable/ic_"))
         }
     }

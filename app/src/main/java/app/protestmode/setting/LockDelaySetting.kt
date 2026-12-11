@@ -22,7 +22,15 @@ object LockDelaySetting : Setting {
     override val iconRes = R.drawable.ic_timer
     override val whyRes = R.string.why_lock_delay
     override val actionRes = R.string.target_shorten
-    override val instructionRes = R.string.instruction_lock_delay
+    override val instruction = TextRes(
+        R.string.instruction_lock_delay,
+        listOf(
+            R.string.aosp_screen_timeout,
+            R.string.aosp_lock_after_timeout,
+            R.string.aosp_immediately,
+            R.string.aosp_power_button_instantly_locks
+        )
+    )
     override val onLabelRes = R.string.state_too_long
     override val offLabelRes = R.string.state_short
     override val observedUris =

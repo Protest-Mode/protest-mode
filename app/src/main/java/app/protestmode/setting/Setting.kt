@@ -2,6 +2,7 @@ package app.protestmode.setting
 
 import android.content.Context
 import android.content.Intent
+import android.content.res.Resources
 import android.net.Uri
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
@@ -70,15 +71,28 @@ data class Reading(
     val guidance: Guidance? = null
 )
 
+/**
+ * A string resource whose %1$s, %2$s… are filled with other string resources: the names Android gives to
+ * its settings (aosp_*, generated from AOSP by scripts/aosp-labels.py, and sys_* for Google or vendor
+ * screens), so that they always match the phone's language and version.
+ */
+data class TextRes(@get:StringRes val id: Int, val args: List<Int> = emptyList()) {
+    fun resolve(resources: Resources): String = if (args.isEmpty()) {
+        resources.getString(id)
+    } else {
+        resources.getString(id, *args.map(resources::getString).toTypedArray())
+    }
+}
+
 /** Advice that differs from the setting's default one; null fields keep the setting's text. */
 data class Guidance(
-    @get:StringRes val instructionRes: Int,
+    val instruction: TextRes,
     @get:StringRes val whyRes: Int,
     @get:StringRes val actionRes: Int? = null,
     @get:StringRes val unknownLabelRes: Int? = null,
     @get:StringRes val confirmRes: Int? = null,
     /** Shown once confirmed, with a grey mark: the protection then depends on the user. */
-    @get:StringRes val confirmedLabelRes: Int? = null,
+    val confirmedLabel: TextRes? = null,
     /** False when the advice is a gesture, not a settings screen: the dialog then only offers to confirm. */
     val opensSettings: Boolean = true
 )
@@ -104,7 +118,7 @@ interface Setting {
     @get:DrawableRes val iconRes: Int
 
     /** Steps shown in the setting's dialog, one per line. */
-    @get:StringRes val instructionRes: Int
+    val instruction: TextRes
 
     /** Why the setting is a risk while it is not protected. */
     @get:StringRes val whyRes: Int

@@ -11,15 +11,19 @@ object LockscreenNotificationsSetting : Setting {
     override val iconRes = R.drawable.ic_notifications
     override val whyRes = R.string.why_lockscreen_notifications
     override val actionRes = R.string.target_hide
-    override val instructionRes
+
+    // Up to Android 9, a list sets what the lock screen shows; then a switch hides sensitive content.
+    override val instruction
         get() = when {
-            VendorSkin.matches() -> R.string.instruction_lockscreen_notifications_vendor
-            Build.VERSION.SDK_INT < Build.VERSION_CODES.N -> R.string.instruction_lockscreen_notifications_v6
-            Build.VERSION.SDK_INT < Build.VERSION_CODES.P -> R.string.instruction_lockscreen_notifications_v7
-            Build.VERSION.SDK_INT < Build.VERSION_CODES.Q -> R.string.instruction_lockscreen_notifications_v9
-            Build.VERSION.SDK_INT < Build.VERSION_CODES.S -> R.string.instruction_lockscreen_notifications_v10
-            Build.VERSION.SDK_INT < Build.VERSION_CODES.BAKLAVA -> R.string.instruction_lockscreen_notifications
-            else -> R.string.instruction_lockscreen_notifications_v16
+            VendorSkin.matches() -> TextRes(R.string.instruction_lockscreen_notifications_vendor)
+            Build.VERSION.SDK_INT < Build.VERSION_CODES.Q -> TextRes(
+                R.string.instruction_lockscreen_notifications_list,
+                listOf(R.string.aosp_lock_screen_notifications, R.string.aosp_hide_sensitive_content)
+            )
+            else -> TextRes(
+                R.string.instruction_lockscreen_notifications,
+                listOf(R.string.aosp_sensitive_notifications)
+            )
         }
     override val onLabelRes = R.string.state_content_visible
     override val offLabelRes = R.string.state_content_hidden
