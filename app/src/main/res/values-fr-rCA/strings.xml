@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android names the Lockdown button "Verrouillage" in Canada and "Verrouiller" in France;
+         the other strings come from values-fr. -->
+    <string name="state_lockdown_confirmed">OK si vous utilisez « Verrouillage »</string>
+    <string name="instruction_lockdown">Pour verrouiller votre téléphone, sélectionnez l\'option « Verrouillage » comme si vous vouliez éteindre le téléphone</string>
+</resources>

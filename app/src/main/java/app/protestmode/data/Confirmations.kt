@@ -1,6 +1,7 @@
 package app.protestmode.data
 
 import android.content.Context
+import androidx.core.content.edit
 import androidx.lifecycle.SavedStateHandle
 import app.protestmode.setting.Reading
 import app.protestmode.setting.SettingId
@@ -8,10 +9,10 @@ import app.protestmode.setting.enumByName
 import java.security.MessageDigest
 
 /**
- * The user's "I checked" confirmations. One that applies to a comparable value (the device name) is
- * kept across launches as a SHA-256 fingerprint of that value, never the value itself, so that a name
+ * The user's confirmations. One that applies to a comparable value (the device name, the Lockdown gesture)
+ * is kept across launches as a SHA-256 fingerprint of that value, never the value itself, so that a name
  * holding a first name is never stored in clear; the others only last for the session. A confirmation
- * is dropped as soon as the confirmed value changes.
+ * is dropped as soon as the confirmed value changes. PRIVACY.md lists what is kept: update it with this class.
  */
 class Confirmations(context: Context, private val savedState: SavedStateHandle) {
     private val prefs = context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE)
@@ -40,11 +41,12 @@ class Confirmations(context: Context, private val savedState: SavedStateHandle) 
 
     private fun save(confirmations: Map<SettingId, String>) {
         savedState[KEY_SESSION] = HashMap(confirmations.filterValues { it.isEmpty() }.mapKeys { it.key.name })
-        val editor = prefs.edit().clear()
-        confirmations.filterValues {
-            it.isNotEmpty()
-        }.forEach { (id, fingerprint) -> editor.putString(id.name, fingerprint) }
-        editor.apply()
+        prefs.edit {
+            clear()
+            confirmations.filterValues {
+                it.isNotEmpty()
+            }.forEach { (id, fingerprint) -> putString(id.name, fingerprint) }
+        }
     }
 
     internal companion object {

@@ -65,7 +65,22 @@ data class Reading(
     val state: SettingState,
     val detail: String? = null,
     /** A manual confirmation is dropped as soon as this value changes. Null means that nothing can be compared. */
-    val confirmationKey: String? = null
+    val confirmationKey: String? = null,
+    /** Replaces the setting's own texts when the advice depends on the phone. */
+    val guidance: Guidance? = null
+)
+
+/** Advice that differs from the setting's default one; null fields keep the setting's text. */
+data class Guidance(
+    @get:StringRes val instructionRes: Int,
+    @get:StringRes val whyRes: Int,
+    @get:StringRes val actionRes: Int? = null,
+    @get:StringRes val unknownLabelRes: Int? = null,
+    @get:StringRes val confirmRes: Int? = null,
+    /** Shown once confirmed, with a grey mark: the protection then depends on the user. */
+    @get:StringRes val confirmedLabelRes: Int? = null,
+    /** False when the advice is a gesture, not a settings screen: the dialog then only offers to confirm. */
+    val opensSettings: Boolean = true
 )
 
 class Probe(val context: Context) {

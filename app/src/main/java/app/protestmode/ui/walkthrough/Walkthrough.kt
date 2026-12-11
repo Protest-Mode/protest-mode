@@ -66,6 +66,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
+import androidx.core.content.edit
 import app.protestmode.R
 import app.protestmode.exposure.ExposureStatus
 import app.protestmode.ui.color
@@ -93,7 +94,7 @@ class WalkthroughStore(context: Context) {
     fun seen() = prefs.getBoolean(KEY, false)
 
     fun markSeen() {
-        prefs.edit().putBoolean(KEY, true).apply()
+        prefs.edit { putBoolean(KEY, true) }
     }
 
     private companion object {

@@ -50,25 +50,43 @@ fun ExposureLabel.titleRes() = when (this) {
 }
 
 @StringRes
-fun SettingRow.stateRes() = if (state == SettingState.UNKNOWN && confirmed) {
-    R.string.setting_state_confirmed
-} else {
-    SettingCatalog[id].labelRes(state)
+fun SettingRow.stateRes() = when {
+    state == SettingState.UNKNOWN && confirmed -> guidance?.confirmedLabelRes ?: R.string.setting_state_confirmed
+    state == SettingState.UNKNOWN -> guidance?.unknownLabelRes ?: SettingCatalog[id].labelRes(state)
+    else -> SettingCatalog[id].labelRes(state)
 }
 
 @StringRes
 fun SettingRow.verdictRes() = when (status) {
     RowStatus.PROTECTED -> R.string.target_ok
     RowStatus.TO_CHECK -> R.string.target_unknown
-    RowStatus.EXPOSED -> SettingCatalog[id].actionRes
+    RowStatus.EXPOSED -> guidance?.actionRes ?: SettingCatalog[id].actionRes
 }
 
 @StringRes
 fun SettingRow.whyRes(): Int? = when (status) {
     RowStatus.PROTECTED -> null
-    RowStatus.TO_CHECK -> R.string.why_unknown
-    RowStatus.EXPOSED -> SettingCatalog[id].whyRes
+    RowStatus.TO_CHECK -> guidance?.whyRes ?: R.string.why_unknown
+    RowStatus.EXPOSED -> guidance?.whyRes ?: SettingCatalog[id].whyRes
 }
+
+@StringRes
+fun SettingRow.instructionRes() = guidance?.instructionRes ?: SettingCatalog[id].instructionRes
+
+@StringRes
+fun SettingRow.confirmRes() = guidance?.confirmRes ?: R.string.action_confirm
+
+/** Protected only as long as the user does what they confirmed: shown with a grey mark. */
+val SettingRow.dependsOnUser get() = isProtected && confirmed && guidance?.confirmedLabelRes != null
+
+/** The advice is a gesture to learn, not a settings screen to open. */
+val SettingRow.isGesture get() = guidance?.opensSettings == false
+
+/** A protected setting opens its screen at once; a gesture stays explained, even once confirmed. */
+val SettingRow.opensAtOnce get() = isProtected && !isGesture
+
+/** A gesture to learn is confirmed from the dialog, after reading it, never straight from the list. */
+val SettingRow.confirmsInList get() = status == RowStatus.TO_CHECK && !isGesture
 
 @StringRes
 fun SettingCategory.titleRes() = when (this) {

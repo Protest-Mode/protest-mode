@@ -33,6 +33,7 @@
     <string name="target_change">À changer</string>
     <string name="target_block">À bloquer</string>
     <string name="action_confirm">J\'ai vérifié</string>
+    <string name="action_understood">J\'ai compris</string>
     <string name="setting_row_a11y">%1$s : %2$s, %3$s</string>
     <string name="category_tracking">Traçage</string>
     <string name="category_tracking_desc">Radios et localisation qui permettent de suivre vos déplacements.</string>
@@ -54,6 +55,8 @@
     <string name="state_secure">Sécurisé</string>
     <string name="state_not_secure">Non sécurisé</string>
     <string name="state_enrolled">Enregistrée</string>
+    <string name="state_lockdown_available">Verrouillage disponible</string>
+    <string name="state_lockdown_confirmed">OK si vous utilisez « Verrouiller »</string>
     <string name="state_none">Aucune</string>
     <string name="state_content_visible">Contenu visible</string>
     <string name="state_content_hidden">Contenu masqué</string>
@@ -138,6 +141,7 @@
     <string name="why_lockscreen_notifications">Vos messages sont lisibles sans déverrouiller.</string>
     <string name="why_security_patch">Des failles connues ne sont pas corrigées.</string>
     <string name="why_biometrics">On peut vous forcer à déverrouiller le téléphone.</string>
+    <string name="why_lockdown">En cas de risque, bloquez l\'empreinte et le visage.</string>
     <string name="why_lock_delay">Le téléphone reste ouvert si on vous le prend.</string>
     <string name="why_advanced_protection">Des protections renforcées d\'Android sont désactivées.</string>
     <string name="why_device_name">Ce nom est visible autour de vous et peut vous identifier.</string>
@@ -147,6 +151,8 @@
     <string name="instruction_advanced_protection">Ouvrez Sécurité et confidentialité › Autres paramètres\nOuvrez Protection avancée\nActivez « Protection de l\'appareil »</string>
     <string name="instruction_airplane">Activez le mode avion</string>
     <string name="instruction_biometrics">Supprimez les empreintes enregistrées\nSupprimez le déverrouillage par le visage</string>
+    <string name="instruction_lockdown">Pour verrouiller votre téléphone, sélectionnez l\'option « Verrouiller » comme si vous vouliez éteindre le téléphone</string>
+    <string name="instruction_lockdown_option">Activez « Afficher l\'option de blocage » dans les paramètres de l\'écran de verrouillage\nOu supprimez les empreintes et le déverrouillage par le visage</string>
     <string name="instruction_ble_scan">Désactivez « Recherche Bluetooth »</string>
     <string name="instruction_ble_scan_entry">Ouvrez Localisation › Recherche\nDésactivez « Recherche Bluetooth »</string>
     <string name="instruction_ble_scan_menu">Ouvrez Localisation › ⋮ › Recherche\nDésactivez « Recherche Bluetooth »</string>

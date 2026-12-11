@@ -33,6 +33,7 @@
     <string name="target_change">Por cambiar</string>
     <string name="target_block">Por bloquear</string>
     <string name="action_confirm">Ya lo he comprobado</string>
+    <string name="action_understood">Entendido</string>
     <string name="setting_row_a11y">%1$s: %2$s, %3$s</string>
     <string name="category_tracking">Rastreo</string>
     <string name="category_tracking_desc">Radios y ubicación que permiten seguir tus desplazamientos.</string>
@@ -54,6 +55,8 @@
     <string name="state_secure">Seguro</string>
     <string name="state_not_secure">No seguro</string>
     <string name="state_enrolled">Registrada</string>
+    <string name="state_lockdown_available">Bloqueo disponible</string>
+    <string name="state_lockdown_confirmed">OK si usas «Bloqueo de seguridad»</string>
     <string name="state_none">Ninguna</string>
     <string name="state_content_visible">Contenido visible</string>
     <string name="state_content_hidden">Contenido oculto</string>
@@ -138,6 +141,7 @@
     <string name="why_lockscreen_notifications">Tus mensajes se pueden leer sin desbloquear.</string>
     <string name="why_security_patch">Hay vulnerabilidades conocidas sin corregir.</string>
     <string name="why_biometrics">Pueden obligarte a desbloquear el teléfono.</string>
+    <string name="why_lockdown">Ante un riesgo, bloquea la huella y el rostro.</string>
     <string name="why_lock_delay">El teléfono sigue abierto si te lo quitan.</string>
     <string name="why_advanced_protection">Las protecciones reforzadas de Android están desactivadas.</string>
     <string name="why_device_name">Este nombre es visible a tu alrededor y puede identificarte.</string>
@@ -147,6 +151,8 @@
     <string name="instruction_advanced_protection">Abre Seguridad y privacidad › Otros ajustes\nAbre Protección avanzada\nActiva «Protección del dispositivo»</string>
     <string name="instruction_airplane">Activa el modo avión</string>
     <string name="instruction_biometrics">Elimina las huellas guardadas\nElimina el desbloqueo facial</string>
+    <string name="instruction_lockdown">Para bloquear tu teléfono, selecciona la opción «Bloqueo de seguridad» como si quisieras apagar el teléfono</string>
+    <string name="instruction_lockdown_option">Activa «Mostrar opción de bloqueo de seguridad» en los ajustes de la pantalla de bloqueo\nO elimina las huellas y el desbloqueo facial</string>
     <string name="instruction_ble_scan">Desactiva «Búsqueda de dispositivos Bluetooth»</string>
     <string name="instruction_ble_scan_entry">Abre Ubicación › Búsqueda\nDesactiva «Búsqueda de dispositivos Bluetooth»</string>
     <string name="instruction_ble_scan_menu">Abre Ubicación › ⋮ › Buscando\nDesactiva «Búsqueda de dispositivos Bluetooth»</string>

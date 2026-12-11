@@ -1,5 +1,6 @@
 package app.protestmode.ui
 
+import android.annotation.SuppressLint
 import android.app.Application
 import android.content.Intent
 import android.database.ContentObserver
@@ -17,6 +18,7 @@ import app.protestmode.exposure.ExposureStatus
 import app.protestmode.feedback.CrashStore
 import app.protestmode.feedback.FeedbackMail
 import app.protestmode.setting.ExposureLabel
+import app.protestmode.setting.Guidance
 import app.protestmode.setting.Reading
 import app.protestmode.setting.SettingCatalog
 import app.protestmode.setting.SettingId
@@ -39,7 +41,13 @@ import kotlinx.coroutines.withContext
 
 enum class RowStatus { PROTECTED, TO_CHECK, EXPOSED }
 
-data class SettingRow(val id: SettingId, val state: SettingState, val confirmed: Boolean, val detail: String? = null) {
+data class SettingRow(
+    val id: SettingId,
+    val state: SettingState,
+    val confirmed: Boolean,
+    val detail: String? = null,
+    val guidance: Guidance? = null
+) {
     val status: RowStatus = when {
         Exposure.isProtected(id, state, confirmed) -> RowStatus.PROTECTED
         state == SettingState.UNKNOWN -> RowStatus.TO_CHECK
@@ -74,6 +82,8 @@ constructor(
     private val readDispatcher: CoroutineDispatcher = Dispatchers.Default,
     private val source: SettingSource = SettingSource.Device
 ) : AndroidViewModel(application) {
+    // The application context lives as long as the process: keeping it cannot leak an activity.
+    @SuppressLint("StaticFieldLeak")
     private val context = application.applicationContext
 
     private val eventChannel = Channel<UiEvent>(Channel.BUFFERED)
@@ -219,7 +229,9 @@ constructor(
                 rows =
                 readings
                     .filterKeys { label == null || label in it.labels }
-                    .map { (id, reading) -> SettingRow(id, reading.state, id in confirmedIds, reading.detail) }
+                    .map { (id, reading) ->
+                        SettingRow(id, reading.state, id in confirmedIds, reading.detail, reading.guidance)
+                    }
             )
     }
 

@@ -33,6 +33,8 @@ internal object HiddenKeys {
     const val LOCK_SCREEN_SHOW_NOTIFICATIONS = "lock_screen_show_notifications"
     const val LOCK_SCREEN_ALLOW_PRIVATE_NOTIFICATIONS = "lock_screen_allow_private_notifications"
 
+    const val LOCKDOWN_IN_POWER_MENU = "lockdown_in_power_menu"
+
     // Only exists once a secure lock screen has been set.
     const val LOCK_SCREEN_LOCK_AFTER_TIMEOUT = "lock_screen_lock_after_timeout"
 }

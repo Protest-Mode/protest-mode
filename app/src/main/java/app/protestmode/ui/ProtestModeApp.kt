@@ -7,7 +7,6 @@ import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.content.res.Resources
-import android.net.Uri
 import android.provider.Settings
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState
@@ -22,6 +21,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalWindowInfo
+import androidx.core.net.toUri
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -89,7 +89,7 @@ fun ProtestModeApp(viewModel: MainViewModel = viewModel()) {
             },
             onContact = viewModel::onContact,
             // The browser loads the page: the app itself still has no Internet access.
-            onContribute = { context.startSafely(Intent(Intent.ACTION_VIEW, Uri.parse(PROJECT_URL))) }
+            onContribute = { context.startSafely(Intent(Intent.ACTION_VIEW, PROJECT_URL.toUri())) }
         )
     } else {
         MainScreen(state = state, snackbar = snackbar, actions = actions, tour = tour)

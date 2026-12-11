@@ -2,6 +2,7 @@ package app.protestmode.ui
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import app.protestmode.R
+import app.protestmode.setting.BiometricsSetting
 import app.protestmode.setting.SettingCatalog
 import app.protestmode.setting.SettingId
 import app.protestmode.setting.SettingState
@@ -71,5 +72,37 @@ class LabelsTest {
         val row = SettingRow(SettingId.DEVICE_NAME, SettingState.UNKNOWN, confirmed = true)
         assertEquals(R.string.setting_state_confirmed, row.stateRes())
         assertNull(row.whyRes())
+    }
+
+    @Test
+    fun aGestureToLearnUsesItsOwnTexts() {
+        val row = SettingRow(
+            SettingId.BIOMETRICS,
+            SettingState.UNKNOWN,
+            confirmed = false,
+            guidance = BiometricsSetting.USE_LOCKDOWN
+        )
+        assertEquals(R.string.state_lockdown_available, row.stateRes())
+        assertEquals(R.string.target_unknown, row.verdictRes())
+        assertEquals(R.string.why_lockdown, row.whyRes())
+        assertEquals(R.string.instruction_lockdown, row.instructionRes())
+        assertEquals(R.string.action_understood, row.confirmRes())
+        assertEquals(false, row.confirmsInList)
+        assertEquals(R.string.state_lockdown_confirmed, row.copy(confirmed = true).stateRes())
+        assertEquals(true, row.copy(confirmed = true).dependsOnUser)
+        assertEquals(false, row.dependsOnUser)
+    }
+
+    @Test
+    fun aHiddenLockdownOptionAsksToSecure() {
+        val row =
+            SettingRow(
+                SettingId.BIOMETRICS,
+                SettingState.ON,
+                confirmed = false,
+                guidance = BiometricsSetting.SHOW_LOCKDOWN
+            )
+        assertEquals(R.string.target_secure, row.verdictRes())
+        assertEquals(R.string.instruction_lockdown_option, row.instructionRes())
     }
 }

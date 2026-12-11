@@ -33,6 +33,7 @@
     <string name="target_change">Da cambiare</string>
     <string name="target_block">Da bloccare</string>
     <string name="action_confirm">Ho verificato</string>
+    <string name="action_understood">Ho capito</string>
     <string name="setting_row_a11y">%1$s: %2$s, %3$s</string>
     <string name="category_tracking">Tracciamento</string>
     <string name="category_tracking_desc">Radio e posizione che permettono di seguire i tuoi spostamenti.</string>
@@ -54,6 +55,8 @@
     <string name="state_secure">Sicuro</string>
     <string name="state_not_secure">Non sicuro</string>
     <string name="state_enrolled">Registrata</string>
+    <string name="state_lockdown_available">Blocco disponibile</string>
+    <string name="state_lockdown_confirmed">OK se usi «Blocco»</string>
     <string name="state_none">Nessuna</string>
     <string name="state_content_visible">Contenuto visibile</string>
     <string name="state_content_hidden">Contenuto nascosto</string>
@@ -138,6 +141,7 @@
     <string name="why_lockscreen_notifications">I tuoi messaggi sono leggibili senza sbloccare.</string>
     <string name="why_security_patch">Ci sono vulnerabilità note non corrette.</string>
     <string name="why_biometrics">Possono costringerti a sbloccare il telefono.</string>
+    <string name="why_lockdown">In caso di rischio, blocca impronta e volto.</string>
     <string name="why_lock_delay">Il telefono resta aperto se te lo prendono.</string>
     <string name="why_advanced_protection">Le protezioni avanzate di Android sono disattivate.</string>
     <string name="why_device_name">Questo nome è visibile intorno a te e può identificarti.</string>
@@ -147,6 +151,8 @@
     <string name="instruction_advanced_protection">Apri Sicurezza e privacy › Altre impostazioni\nApri Protezione avanzata\nAttiva «Protezione del dispositivo»</string>
     <string name="instruction_airplane">Attiva la modalità aereo</string>
     <string name="instruction_biometrics">Elimina le impronte salvate\nElimina lo sblocco con il volto</string>
+    <string name="instruction_lockdown">Per bloccare il telefono, seleziona l\'opzione «Blocco» come se volessi spegnere il telefono</string>
+    <string name="instruction_lockdown_option">Attiva «Mostra opzione di blocco» nelle impostazioni della schermata di blocco\nOppure elimina le impronte e lo sblocco con il volto</string>
     <string name="instruction_ble_scan">Disattiva la ricerca (o scansione) di dispositivi Bluetooth</string>
     <string name="instruction_ble_scan_entry">Apri Geolocalizzazione › Ricerca\nDisattiva «Ricerca di dispositivi Bluetooth»</string>
     <string name="instruction_ble_scan_menu">Apri Geolocalizzazione › ⋮ › Ricerca\nDisattiva «Ricerca di dispositivi Bluetooth»</string>

@@ -157,7 +157,7 @@ fun MainScreen(state: MainUiState, snackbar: SnackbarHostState, actions: MainAct
                             val tourTarget = if (position == tourSetting) targets else null
                             SettingRowItem(
                                 row = row,
-                                onClick = { if (row.isProtected) actions.onRowClick(row) else detailFor = row.id },
+                                onClick = { if (row.opensAtOnce) actions.onRowClick(row) else detailFor = row.id },
                                 onConfirm = { actions.onConfirm(row.id) },
                                 modifier =
                                 Modifier

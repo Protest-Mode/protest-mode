@@ -12,6 +12,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import app.protestmode.R
+import app.protestmode.setting.BiometricsSetting
 import app.protestmode.setting.SettingCatalog
 import app.protestmode.setting.SettingId
 import app.protestmode.setting.SettingState
@@ -110,5 +111,37 @@ class MainScreenUiTest {
         val heading = compose.onNode(isHeading() and hasText(tracking)).fetchSemanticsNode()
         val description = heading.config.getOrNull(SemanticsProperties.ContentDescription).orEmpty()
         assertTrue(description.toString(), description.any { it == "$tracking, $count" })
+    }
+
+    @Test
+    fun theLockdownGestureIsConfirmedFromItsDialogOnly() {
+        val row = SettingRow(
+            SettingId.BIOMETRICS,
+            SettingState.UNKNOWN,
+            confirmed = false,
+            guidance = BiometricsSetting.USE_LOCKDOWN
+        )
+        show(loadedState(listOf(row)))
+        assertTrue(hasNoNode(text(R.string.action_understood)))
+        compose.onNodeWithText(title(SettingId.BIOMETRICS)).performClick()
+        assertTrue(hasNoNode(text(R.string.action_open_settings)))
+        compose.onNode(inDialog(text(R.string.action_understood))).performClick()
+        assertEquals(listOf(SettingId.BIOMETRICS), recorded.confirmed)
+        assertTrue(recorded.opened.isEmpty())
+    }
+
+    @Test
+    fun aConfirmedGestureStillShowsItsExplanation() {
+        val row = SettingRow(
+            SettingId.BIOMETRICS,
+            SettingState.UNKNOWN,
+            confirmed = true,
+            guidance = BiometricsSetting.USE_LOCKDOWN
+        )
+        show(loadedState(listOf(row)))
+        compose.onNodeWithText(title(SettingId.BIOMETRICS)).performClick()
+        compose.onNode(inDialog(text(R.string.instruction_lockdown))).assertExists()
+        assertTrue(recorded.opened.isEmpty())
+        assertTrue(hasNoNode(text(R.string.action_understood)))
     }
 }

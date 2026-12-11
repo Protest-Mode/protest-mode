@@ -29,6 +29,9 @@ import app.protestmode.setting.SettingCatalog
 import app.protestmode.ui.RowStatus
 import app.protestmode.ui.SettingRow
 import app.protestmode.ui.a11yRes
+import app.protestmode.ui.confirmRes
+import app.protestmode.ui.confirmsInList
+import app.protestmode.ui.dependsOnUser
 import app.protestmode.ui.stateRes
 import app.protestmode.ui.theme.LocalStatusColors
 import app.protestmode.ui.verdictRes
@@ -77,12 +80,12 @@ fun SettingRowItem(row: SettingRow, onClick: () -> Unit, onConfirm: () -> Unit, 
             }
             RiskBadge(row.id.risk, active = !row.isProtected)
         }
-        if (row.status == RowStatus.TO_CHECK) {
+        if (row.confirmsInList) {
             OutlinedButton(
                 onClick = onConfirm,
                 modifier = Modifier.padding(start = 56.dp, end = 16.dp, bottom = 8.dp).heightIn(min = 48.dp)
             ) {
-                Text(stringResource(R.string.action_confirm))
+                Text(stringResource(row.confirmRes()))
             }
         }
     }
@@ -92,10 +95,12 @@ fun SettingRowItem(row: SettingRow, onClick: () -> Unit, onConfirm: () -> Unit, 
 private fun StatusPill(row: SettingRow) {
     val colors = LocalStatusColors.current
     val (glyph, container, content) =
-        when (row.status) {
-            RowStatus.PROTECTED -> Triple(R.drawable.ic_check, colors.discreet, colors.onDiscreet)
-            RowStatus.TO_CHECK -> Triple(R.drawable.ic_question, colors.unknown, MaterialTheme.colorScheme.surface)
-            RowStatus.EXPOSED -> Triple(R.drawable.ic_close, colors.exposed, colors.onExposed)
+        when {
+            row.dependsOnUser -> Triple(R.drawable.ic_check, colors.unknown, MaterialTheme.colorScheme.surface)
+            row.status == RowStatus.PROTECTED -> Triple(R.drawable.ic_check, colors.discreet, colors.onDiscreet)
+            row.status == RowStatus.TO_CHECK ->
+                Triple(R.drawable.ic_question, colors.unknown, MaterialTheme.colorScheme.surface)
+            else -> Triple(R.drawable.ic_close, colors.exposed, colors.onExposed)
         }
     Box(
         contentAlignment = Alignment.Center,

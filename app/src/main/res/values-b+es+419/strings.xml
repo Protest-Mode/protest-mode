@@ -17,4 +17,7 @@
     <string name="instruction_ble_scan_entry">Abre Ubicación › Buscando\nDesactiva «Búsqueda de dispositivos Bluetooth»</string>
     <string name="instruction_lockscreen_notifications_v10">Primero configura un bloqueo de pantalla\nDesactiva «Notificaciones confidenciales»</string>
     <string name="instruction_advanced_protection">Abre Seguridad y privacidad › Otros parámetros de configuración\nAbre Protección avanzada\nActiva «Protección del dispositivo»</string>
+    <string name="instruction_lockdown_option">Activa «Mostrar opción de bloqueo» en la configuración de la pantalla de bloqueo\nO elimina las huellas y el desbloqueo facial</string>
+    <string name="instruction_lockdown">Para bloquear tu teléfono, selecciona la opción «Bloqueo» como si quisieras apagar el teléfono</string>
+    <string name="state_lockdown_confirmed">OK si usas «Bloqueo»</string>
 </resources>

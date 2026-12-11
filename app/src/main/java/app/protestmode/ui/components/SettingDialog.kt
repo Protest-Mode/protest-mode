@@ -22,11 +22,14 @@ import app.protestmode.R
 import app.protestmode.setting.SettingCatalog
 import app.protestmode.ui.RowStatus
 import app.protestmode.ui.SettingRow
+import app.protestmode.ui.confirmRes
+import app.protestmode.ui.instructionRes
+import app.protestmode.ui.isGesture
 
 @Composable
 fun SettingDialog(row: SettingRow, onOpenSettings: () -> Unit, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     val setting = SettingCatalog[row.id]
-    val steps = stringResource(setting.instructionRes).lines().filter { it.isNotBlank() }
+    val steps = stringResource(row.instructionRes()).lines().filter { it.isNotBlank() }
     val stepsTitle = if (steps.size == 1) R.string.setting_steps_one else R.string.setting_steps_many
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -65,14 +68,20 @@ fun SettingDialog(row: SettingRow, onOpenSettings: () -> Unit, onConfirm: () -> 
                         }
                     }
                 }
-                if (row.status == RowStatus.TO_CHECK) {
+                if (row.status == RowStatus.TO_CHECK && !row.isGesture) {
                     OutlinedButton(onClick = onConfirm, modifier = Modifier.padding(top = 4.dp)) {
-                        Text(stringResource(R.string.action_confirm))
+                        Text(stringResource(row.confirmRes()))
                     }
                 }
             }
         },
-        confirmButton = { Button(onClick = onOpenSettings) { Text(stringResource(R.string.action_open_settings)) } },
+        confirmButton = {
+            if (!row.isGesture) {
+                Button(onClick = onOpenSettings) { Text(stringResource(R.string.action_open_settings)) }
+            } else if (row.status == RowStatus.TO_CHECK) {
+                Button(onClick = onConfirm) { Text(stringResource(row.confirmRes())) }
+            }
+        },
         dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.action_close)) } }
     )
 }

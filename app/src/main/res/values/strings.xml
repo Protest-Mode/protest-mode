@@ -33,6 +33,7 @@
     <string name="target_change">To change</string>
     <string name="target_block">To block</string>
     <string name="action_confirm">I checked</string>
+    <string name="action_understood">Got it</string>
     <string name="setting_row_a11y">%1$s: %2$s, %3$s</string>
     <string name="category_tracking">Tracking</string>
     <string name="category_tracking_desc">Radios and location that make your movements traceable.</string>
@@ -54,6 +55,8 @@
     <string name="state_secure">Secure</string>
     <string name="state_not_secure">Not secure</string>
     <string name="state_enrolled">Enrolled</string>
+    <string name="state_lockdown_available">Lockdown available</string>
+    <string name="state_lockdown_confirmed">OK if you use “Lockdown”</string>
     <string name="state_none">None</string>
     <string name="state_content_visible">Content visible</string>
     <string name="state_content_hidden">Content hidden</string>
@@ -137,6 +140,7 @@
     <string name="why_lockscreen_notifications">Your messages are readable without unlocking.</string>
     <string name="why_security_patch">Known flaws are not fixed.</string>
     <string name="why_biometrics">You can be forced to unlock the phone.</string>
+    <string name="why_lockdown">When at risk, block fingerprint and face unlock.</string>
     <string name="why_lock_delay">The phone stays open if someone takes it.</string>
     <string name="why_advanced_protection">Android\'s stronger protections are off.</string>
     <string name="why_device_name">This name is visible around you and can identify you.</string>
@@ -146,6 +150,8 @@
     <string name="instruction_advanced_protection">Open Security &amp; privacy › Other settings\nOpen Advanced Protection\nTurn on “Device protection”</string>
     <string name="instruction_airplane">Turn on airplane mode</string>
     <string name="instruction_biometrics">Remove saved fingerprints\nRemove face unlock</string>
+    <string name="instruction_lockdown">To lock your phone, select the “Lockdown” option, as if you wanted to turn the phone off</string>
+    <string name="instruction_lockdown_option">Turn on “Show lockdown option” in the lock screen settings\nOr remove fingerprints and face unlock</string>
     <string name="instruction_ble_scan">Turn off “Bluetooth scanning”</string>
     <string name="instruction_ble_scan_entry">Open Location › Scanning\nTurn off “Bluetooth scanning”</string>
     <string name="instruction_ble_scan_menu">Open Location › ⋮ › Scanning\nTurn off “Bluetooth scanning”</string>

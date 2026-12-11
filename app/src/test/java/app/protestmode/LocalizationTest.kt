@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
@@ -55,6 +56,18 @@ class LocalizationTest {
     @Test
     @Config(qualifiers = "b+es+419")
     fun latinAmericanSpanishKeepsTheSpanishStrings() = assertEquals("Seguimiento de la ubicación", label())
+
+    @Test
+    @Config(qualifiers = "fr-rCA")
+    fun canadianFrenchNamesTheLockdownButtonItsOwnWay() {
+        assertEquals("Mode Manif", appName())
+        assertTrue(context.getString(R.string.instruction_lockdown).contains("Verrouillage"))
+    }
+
+    @Test
+    @Config(qualifiers = "fr")
+    fun frenchNamesTheLockdownButtonVerrouiller() =
+        assertTrue(context.getString(R.string.instruction_lockdown).contains("Verrouiller"))
 
     @Test
     @Config(qualifiers = "it")
