@@ -11,9 +11,9 @@ concurrency:
   group: release-${{ github.ref }}
 
 env:
-  # SHA-256 of the signing certificates: an artifact signed with any other key is refused.
+  # SHA-256 of the app certificate: an artifact signed with any other key is refused. Google Play
+  # expects it on the AAB too.
   CERTIFICATE: BE:5A:AE:DD:D0:2A:EE:76:CB:0A:2F:87:B2:07:11:17:57:D0:99:51:DB:C9:D8:F0:75:D0:41:2C:B8:0E:2C:A6
-  UPLOAD_CERTIFICATE: f481a20cd16f42545c6cc838a150565882c7a4e5b70e8d8df98c59c3cdc8ec69
 
 jobs:
   release:
@@ -82,26 +82,23 @@ jobs:
 
       - name: Sign the AAB
         env:
-          KEYSTORE: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
-          KS_PASS: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+          KS_PASS: ${{ secrets.APP_KEYSTORE_PASSWORD }}
           VERSION: ${{ steps.version.outputs.version }}
         run: |
-          keystore="$RUNNER_TEMP/upload.jks"
-          printf '%s' "$KEYSTORE" | base64 -d > "$keystore"
           aab="$RUNNER_TEMP/protest-mode-$VERSION.aab"
-          jarsigner -keystore "$keystore" -storepass:env KS_PASS -keypass:env KS_PASS \
+          jarsigner -keystore "$RUNNER_TEMP/app.jks" -storepass:env KS_PASS -keypass:env KS_PASS \
             -sigalg SHA256withRSA -digestalg SHA-256 -signedjar "$aab" \
-            app/build/outputs/bundle/release/app-release.aab upload > /dev/null
+            app/build/outputs/bundle/release/app-release.aab protestmode > /dev/null
           certificate="$(keytool -J-Duser.language=en -printcert -jarfile "$aab" \
             | sed -n 's/^[[:space:]]*SHA256: //p' | head -1 | tr -d ':' | tr 'A-F' 'a-f')"
-          if [ "$certificate" != "$UPLOAD_CERTIFICATE" ]; then
-            echo "::error::The AAB is not signed with the upload certificate"
+          if [ "$certificate" != "$(echo "$CERTIFICATE" | tr -d ':' | tr 'A-F' 'a-f')" ]; then
+            echo "::error::The AAB is not signed with the app certificate"
             exit 1
           fi
 
-      - name: Remove the keystores
+      - name: Remove the keystore
         if: always()
-        run: rm -f "$RUNNER_TEMP/app.jks" "$RUNNER_TEMP/upload.jks"
+        run: rm -f "$RUNNER_TEMP/app.jks"
 
       # Pre-releases (tags with a suffix) stay on GitHub. Play comes first: a failure there stops the
       # GitHub release, so both channels always carry the same versions.
