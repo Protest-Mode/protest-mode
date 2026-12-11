@@ -8,6 +8,7 @@ Usage:
 The service account key is read from PLAY_SERVICE_ACCOUNT_JSON (its content), or from the file named
 by PLAY_SERVICE_ACCOUNT_FILE. It is signed with openssl: no third-party library is needed.
 --check only opens an edit, prints the current state of the track and discards the edit.
+A version already on the track is left as is, so that the release workflow can be run again.
 """
 
 import argparse
@@ -127,6 +128,13 @@ def main():
         for release in track.get("releases", []):
             print(f"{args.track}: {release.get('name')} {release.get('versionCodes')} {release.get('status')}")
         print("Access to Google Play checked")
+        return
+
+    # A rerun of the release workflow (after a later step failed) must not fail here: the version is already out.
+    track = call("GET", f"{API}/edits/{edit}/tracks/{args.track}", access=access)
+    if any(str(args.version_code) in release.get("versionCodes", []) for release in track.get("releases", [])):
+        call("DELETE", f"{API}/edits/{edit}", access=access)
+        print(f"{args.version_name} ({args.version_code}) is already on the {args.track} track: nothing to do")
         return
 
     bundle = call("POST", f"{UPLOAD}/edits/{edit}/bundles?uploadType=media", aab,
