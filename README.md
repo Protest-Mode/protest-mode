@@ -29,7 +29,7 @@ Get your phone ready for a protest: limit tracking and protect your anonymity.
 
 - **No `INTERNET` permission:** no data can leave the phone. No account, no ads, no SDK, no telemetry.
 - **Normal permissions only,** to read the state of the settings.
-- **Almost nothing stored:** the SHA-256 fingerprint of a checked device name and, after a crash, the error report until you send or dismiss it. Cloud backup is off.
+- **Almost nothing stored:** the SHA-256 fingerprint of a checked device name, whether you know the Lockdown gesture, whether the tour was offered and, after a crash, the error report until you send or dismiss it. Cloud backup is off.
 - **Feedback and crash reports** go through your own email app, only when you choose to send them.
 
 ## Contributing
