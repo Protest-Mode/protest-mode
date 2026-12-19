@@ -78,7 +78,9 @@ jobs:
             echo "::error::The APK is not signed with the app certificate"
             exit 1
           fi
-          (cd dist && sha256sum "${apk#dist/}" > SHA256SUMS && cat SHA256SUMS)
+          # Same file under a fixed name: releases/latest/download/protest-mode.apk always gets the latest one.
+          cp "$apk" dist/protest-mode.apk
+          (cd dist && sha256sum "${apk#dist/}" protest-mode.apk > SHA256SUMS && cat SHA256SUMS)
 
       - name: Sign the AAB
         env:
