@@ -14,8 +14,8 @@ android {
         applicationId = appId
         minSdk = 23
         targetSdk = 36
-        versionCode = 11
-        versionName = "1.1.0"
+        versionCode = 12
+        versionName = "1.2.0"
         // AndroidX ships its strings in about a hundred languages; the app only offers these ones.
         androidResources.localeFilters += listOf("en", "fr", "fr-rCA", "es", "b+es+419", "it")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
