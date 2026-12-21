@@ -89,7 +89,7 @@ jobs:
           fi
           # Same file under a fixed name: releases/latest/download/protest-mode.apk always gets the latest one.
           cp "$apk" dist/protest-mode.apk
-          (cd dist && sha256sum "${apk#dist/}" protest-mode.apk > SHA256SUMS && cat SHA256SUMS)
+          sha256sum "$apk"
 
       - name: Sign the AAB
         env:
@@ -130,5 +130,5 @@ jobs:
         run: |
           prerelease=""
           case "$VERSION" in *-*) prerelease="--prerelease" ;; esac
-          gh release create "$GITHUB_REF_NAME" dist/*.apk dist/SHA256SUMS \
+          gh release create "$GITHUB_REF_NAME" dist/*.apk \
             --title "Protest Mode $VERSION" --notes-file "$RUNNER_TEMP/notes.md" $prerelease
