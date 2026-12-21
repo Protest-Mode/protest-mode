@@ -182,6 +182,7 @@
     <string name="walkthrough_banner">Tu nivel de protección de un vistazo</string>
     <string name="walkthrough_labels">Filtra los ajustes según lo que quieras proteger.</string>
     <string name="walkthrough_setting">Toca un ajuste por cambiar: la app te dice qué hacer y abre la pantalla adecuada.</string>
+    <string name="walkthrough_reminder">No lo olvides: el móvil más seguro en una manifestación es el que dejas en casa.</string>
     <string name="walkthrough_next">Siguiente</string>
     <string name="walkthrough_done">Entendido</string>
     <string name="walkthrough_skip">Omitir</string>
@@ -196,7 +197,7 @@
     <string name="advanced_title">Avanzado</string>
     <string name="action_back">Atrás</string>
     <string name="advanced_hide_summary">Dale el aspecto de una app normal.</string>
-    <string name="advanced_tour_summary">Las partes principales de la pantalla, en 3 pasos.</string>
+    <string name="advanced_tour_summary">Las partes principales de la pantalla, en 4 pasos.</string>
     <string name="advanced_contact_summary">Un error, una idea, una pregunta: por correo.</string>
     <string name="advanced_contribute_summary">El código es libre: propón mejoras en GitHub.</string>
 </resources>

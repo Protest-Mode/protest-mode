@@ -182,6 +182,7 @@
     <string name="walkthrough_banner">Il tuo livello di protezione a colpo d\'occhio</string>
     <string name="walkthrough_labels">Filtra le impostazioni in base a ciò che vuoi proteggere.</string>
     <string name="walkthrough_setting">Tocca un\'impostazione da cambiare: l\'app ti dice cosa fare e apre la schermata giusta.</string>
+    <string name="walkthrough_reminder">Da non dimenticare: il telefono più sicuro in manifestazione è quello che lasci a casa.</string>
     <string name="walkthrough_next">Avanti</string>
     <string name="walkthrough_done">Ho capito</string>
     <string name="walkthrough_skip">Salta</string>
@@ -196,7 +197,7 @@
     <string name="advanced_title">Avanzate</string>
     <string name="action_back">Indietro</string>
     <string name="advanced_hide_summary">Dalle l\'aspetto di un\'app qualsiasi.</string>
-    <string name="advanced_tour_summary">Le parti principali dello schermo, in 3 passaggi.</string>
+    <string name="advanced_tour_summary">Le parti principali dello schermo, in 4 passaggi.</string>
     <string name="advanced_contact_summary">Un bug, un\'idea, una domanda: via email.</string>
     <string name="advanced_contribute_summary">Il codice è libero: proponi miglioramenti su GitHub.</string>
 </resources>

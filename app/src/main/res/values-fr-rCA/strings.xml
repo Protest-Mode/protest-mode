@@ -184,6 +184,7 @@
     <string name="walkthrough_banner">Votre niveau de protection en un coup d\'œil</string>
     <string name="walkthrough_labels">Filtrez les réglages selon ce que vous voulez protéger.</string>
     <string name="walkthrough_setting">Touchez un réglage à changer : l\'app vous dit quoi faire et ouvre le bon écran.</string>
+    <string name="walkthrough_reminder">Ne pas oublier : le téléphone le plus sûr en manifestation est celui que vous laissez chez vous.</string>
     <string name="walkthrough_next">Suivant</string>
     <string name="walkthrough_done">C\'est parti</string>
     <string name="walkthrough_skip">Passer</string>
@@ -198,7 +199,7 @@
     <string name="advanced_title">Avancé</string>
     <string name="action_back">Retour</string>
     <string name="advanced_hide_summary">Donnez-lui l\'apparence d\'une app ordinaire.</string>
-    <string name="advanced_tour_summary">Les principaux éléments de l\'écran, en 3 étapes.</string>
+    <string name="advanced_tour_summary">Les principaux éléments de l\'écran, en 4 étapes.</string>
     <string name="advanced_contact_summary">Un bogue, une idée, une question : par courriel.</string>
     <string name="advanced_contribute_summary">Le code est libre : proposez des améliorations sur GitHub.</string>
 </resources>

@@ -181,6 +181,7 @@
     <string name="walkthrough_banner">Your protection level at a glance</string>
     <string name="walkthrough_labels">Filter the settings by what you want to protect.</string>
     <string name="walkthrough_setting">Tap a setting to change: the app tells you what to do and opens the right screen.</string>
+    <string name="walkthrough_reminder">Don\'t forget: the safest phone at a protest is the one you leave at home.</string>
     <string name="walkthrough_next">Next</string>
     <string name="walkthrough_done">Got it</string>
     <string name="walkthrough_skip">Skip</string>
@@ -195,7 +196,7 @@
     <string name="advanced_title">Advanced</string>
     <string name="action_back">Back</string>
     <string name="advanced_hide_summary">Make it look like an ordinary app.</string>
-    <string name="advanced_tour_summary">The main parts of the screen, in 3 steps.</string>
+    <string name="advanced_tour_summary">The main parts of the screen, in 4 steps.</string>
     <string name="advanced_contact_summary">A bug, an idea, a question: by email.</string>
     <string name="advanced_contribute_summary">The code is free: suggest improvements on GitHub.</string>
 </resources>

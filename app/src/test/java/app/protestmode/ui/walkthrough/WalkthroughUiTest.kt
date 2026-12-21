@@ -53,24 +53,27 @@ class WalkthroughUiTest {
         show(loadedState(rows, offerTour = true))
         tap(R.string.walkthrough_ask_no)
         assertEquals(1, recorded.toursDone)
-        assertTrue(!exists("1/3"))
+        assertTrue(!exists("1/4"))
     }
 
     @Test
     fun theTourGoesThroughEachStepThenEnds() {
         show(loadedState(rows, offerTour = true))
         tap(R.string.walkthrough_ask_yes)
-        assertTrue(exists("1/3"))
+        assertTrue(exists("1/4"))
         ExposureStatus.entries.forEach { assertTrue(exists(text(it.titleRes()))) }
         tap(R.string.walkthrough_next)
-        assertTrue(exists("2/3"))
+        assertTrue(exists("2/4"))
         assertTrue(exists(text(R.string.walkthrough_labels)))
         tap(R.string.walkthrough_next)
-        assertTrue(exists("3/3"))
+        assertTrue(exists("3/4"))
         assertTrue(exists(text(R.string.walkthrough_setting)))
+        tap(R.string.walkthrough_next)
+        assertTrue(exists("4/4"))
+        assertTrue(exists(text(R.string.walkthrough_reminder)))
         tap(R.string.walkthrough_done)
         assertEquals(1, recorded.toursDone)
-        assertTrue(!exists("3/3"))
+        assertTrue(!exists("4/4"))
     }
 
     @Test
@@ -79,18 +82,18 @@ class WalkthroughUiTest {
         tap(R.string.walkthrough_ask_yes)
         tap(R.string.walkthrough_skip)
         assertEquals(1, recorded.toursDone)
-        assertTrue(!exists("1/3"))
+        assertTrue(!exists("1/4"))
     }
 
     @Test
     fun theBackKeyEndsTheTourWithoutLeaving() {
         val tour = show(loadedState(rows))
         compose.runOnIdle { tour.start() }
-        assertTrue(exists("1/3"))
+        assertTrue(exists("1/4"))
         compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
         compose.waitForIdle()
         assertEquals(1, recorded.toursDone)
-        assertTrue(!exists("1/3"))
+        assertTrue(!exists("1/4"))
         assertTrue(!compose.activity.isFinishing)
     }
 
@@ -98,7 +101,7 @@ class WalkthroughUiTest {
     fun theSettingStepIsLeftOutWhenEverythingIsProtected() {
         val tour = show(loadedState(listOf(protectedRow(SettingId.AIRPLANE))))
         compose.runOnIdle { tour.start() }
-        assertTrue(exists("1/2"))
+        assertTrue(exists("1/3"))
     }
 
     @Test
@@ -106,7 +109,7 @@ class WalkthroughUiTest {
         val tour = show(loadedState(rows, offerTour = false))
         assertTrue(!exists(text(R.string.walkthrough_ask_title)))
         compose.runOnIdle { tour.start() }
-        assertTrue(exists("1/3"))
+        assertTrue(exists("1/4"))
         assertTrue(!exists(text(R.string.walkthrough_ask_title)))
     }
 }

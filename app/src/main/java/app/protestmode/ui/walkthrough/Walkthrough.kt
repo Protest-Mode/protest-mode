@@ -73,10 +73,12 @@ import app.protestmode.ui.color
 import app.protestmode.ui.descriptionRes
 import app.protestmode.ui.titleRes
 
-enum class WalkStep(@StringRes val textRes: Int) {
+/** A step without [targeted] shows its text in the middle of the dimmed screen, with no spotlight. */
+enum class WalkStep(@StringRes val textRes: Int, val targeted: Boolean = true) {
     BANNER(R.string.walkthrough_banner),
     LABELS(R.string.walkthrough_labels),
-    SETTING(R.string.walkthrough_setting)
+    SETTING(R.string.walkthrough_setting),
+    REMINDER(R.string.walkthrough_reminder, targeted = false)
 }
 
 @Stable
@@ -154,6 +156,7 @@ fun Walkthrough(
         when (steps[current]) {
             WalkStep.BANNER, WalkStep.LABELS -> listState.animateScrollToItem(0)
             WalkStep.SETTING -> settingIndex?.let { listState.animateScrollToItem(it) }
+            WalkStep.REMINDER -> Unit
         }
     }
     WalkthroughOverlay(
@@ -224,7 +227,7 @@ private fun WalkthroughOverlay(
     val density = LocalDensity.current
     val margin = with(density) { 8.dp.toPx() }
     val gap = with(density) { 12.dp.toPx() }
-    val target = targets.bounds[step]?.let {
+    val target = targets.bounds[step]?.takeIf { step.targeted }?.let {
         Rect(
             it.left - margin,
             it.top - margin,
@@ -234,6 +237,7 @@ private fun WalkthroughOverlay(
     }
     val spot = remember { Animatable(Rect.Zero, Rect.VectorConverter) }
     var placed by remember { mutableStateOf(false) }
+    val spotted = placed && step.targeted
     LaunchedEffect(target) {
         if (target == null) return@LaunchedEffect
         if (placed) {
@@ -258,7 +262,7 @@ private fun WalkthroughOverlay(
                 .graphicsLayer(compositingStrategy = CompositingStrategy.Offscreen)
         ) {
             drawRect(Color.Black.copy(alpha = 0.72f))
-            if (!placed) return@Canvas
+            if (!spotted) return@Canvas
             val s = spot.value
             drawRoundRect(
                 color = Color.Transparent,
@@ -291,7 +295,7 @@ private fun WalkthroughOverlay(
                 .padding(horizontal = 16.dp)
                 .fillMaxWidth()
                 .offset {
-                    IntOffset(0, bubbleTop(spot.value.takeIf { placed }, bubbleHeight, screenHeight, gap).toInt())
+                    IntOffset(0, bubbleTop(spot.value.takeIf { spotted }, bubbleHeight, screenHeight, gap).toInt())
                 }
                 .onSizeChanged { bubbleHeight = it.height.toFloat() }
                 // Hidden until its height is known, so that it is never drawn at a wrong place first.

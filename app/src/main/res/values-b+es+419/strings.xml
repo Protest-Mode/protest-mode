@@ -11,4 +11,5 @@
     <string name="instruction_hotspot">Desactiva el hotspot</string>
     <string name="instruction_encryption">Primero configura un bloqueo de pantalla\nActiva la encriptación</string>
     <string name="instruction_lockdown_option">Activa «%1$s» en la configuración de la pantalla de bloqueo\nO elimina las huellas y el desbloqueo facial</string>
+    <string name="walkthrough_reminder">No lo olvides: el celular más seguro en una marcha es el que dejas en casa.</string>
 </resources>
