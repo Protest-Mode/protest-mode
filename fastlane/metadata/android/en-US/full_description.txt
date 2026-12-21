@@ -20,7 +20,7 @@ Give the app a generic icon and name to hide it on your phone. Its preview in re
 <b>Private by design</b>
 • No Internet permission: your data never leaves your phone
 • No account, no ads, no trackers, no data collection
-• Free and open source software (GPL-3.0), with public code
+• Free and open source software (GPL-3.0 or later), with public code
 • Works without Google Play services, including on de-Googled Android phones
 • Lightweight and stable
 • Compatible with very old devices

@@ -20,7 +20,7 @@ Dale a la app un ícono y un nombre genéricos para ocultarla en tu celular. Su 
 <b>Privada por diseño</b>
 • Sin permiso de Internet: tus datos nunca salen de tu celular
 • Sin cuenta, sin anuncios, sin rastreadores, sin recopilación de datos
-• Software libre y de código abierto (GPL-3.0), con el código público
+• Software libre y de código abierto (GPL-3.0 o posterior), con el código público
 • Funciona sin los servicios de Google Play, también en celulares Android sin Google
 • Ligera y estable
 • Compatible con dispositivos muy antiguos

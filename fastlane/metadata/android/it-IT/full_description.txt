@@ -20,7 +20,7 @@ Dai all'app un'icona e un nome generici per nasconderla sul telefono. Anche la s
 <b>Riservata per scelta</b>
 • Nessun permesso Internet: i tuoi dati non lasciano mai il telefono
 • Nessun account, nessuna pubblicità, nessun tracker, nessuna raccolta di dati
-• Software libero e open source (GPL-3.0), con codice pubblico
+• Software libero e open source (GPL-3.0 o successiva), con codice pubblico
 • Funziona senza i servizi Google Play, anche sui telefoni Android senza Google
 • Leggera e stabile
 • Compatibile con dispositivi molto vecchi

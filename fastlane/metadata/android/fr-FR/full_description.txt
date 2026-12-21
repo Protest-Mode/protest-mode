@@ -20,7 +20,7 @@ Changez l'icône et le nom de l'app en une app générique pour la dissimuler da
 <b>Confidentielle par conception</b>
 • Aucune permission Internet : vos données ne quittent jamais votre téléphone
 • Pas de compte, pas de pub, pas de traqueurs, aucune collecte de données
-• Logiciel libre et open source (GPL-3.0), au code public
+• Logiciel libre et open source (GPL-3.0 ou ultérieure), au code public
 • Fonctionne sans les services Google Play, y compris sur les téléphones Android dégooglisés
 • Légère et stable
 • Compatible avec de très anciens appareils
