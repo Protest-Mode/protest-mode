@@ -52,8 +52,11 @@ fun ExposureLabel.titleRes() = when (this) {
     ExposureLabel.ACTIVITY_HISTORY -> R.string.label_activity_history
 }
 
+/** Protected because the user said so, not because the app read it: it can be wrong or become wrong. */
+val SettingRow.manuallyConfirmed get() = state == SettingState.UNKNOWN && confirmed
+
 fun SettingRow.stateText(): TextRes = when {
-    state == SettingState.UNKNOWN && confirmed -> guidance?.confirmedLabel ?: TextRes(R.string.setting_state_confirmed)
+    manuallyConfirmed -> guidance?.confirmedLabel ?: TextRes(R.string.setting_state_confirmed)
     state == SettingState.UNKNOWN -> TextRes(guidance?.unknownLabelRes ?: SettingCatalog[id].labelRes(state))
     else -> TextRes(SettingCatalog[id].labelRes(state))
 }
@@ -83,13 +86,13 @@ fun stringResource(text: TextRes): String = text.resolve(LocalResources.current)
 fun SettingRow.confirmRes() = guidance?.confirmRes ?: R.string.action_confirm
 
 /** Protected only as long as the user does what they confirmed: shown with a grey mark. */
-val SettingRow.dependsOnUser get() = isProtected && confirmed && guidance?.confirmedLabel != null
+val SettingRow.dependsOnUser get() = manuallyConfirmed && guidance?.confirmedLabel != null
 
 /** The advice is a gesture to learn, not a settings screen to open. */
 val SettingRow.isGesture get() = guidance?.opensSettings == false
 
-/** A protected setting opens its screen at once; a gesture stays explained, even once confirmed. */
-val SettingRow.opensAtOnce get() = isProtected && !isGesture
+/** A setting read as protected opens its screen at once; a manual check keeps showing its steps. */
+val SettingRow.opensAtOnce get() = isProtected && !manuallyConfirmed
 
 /** A gesture to learn is confirmed from the dialog, after reading it, never straight from the list. */
 val SettingRow.confirmsInList get() = status == RowStatus.TO_CHECK && !isGesture

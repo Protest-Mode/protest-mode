@@ -76,6 +76,20 @@ class LabelsTest {
     }
 
     @Test
+    fun onlyASettingReadAsProtectedOpensAtOnce() {
+        assertEquals(true, SettingRow(SettingId.WIFI, SettingState.OFF, confirmed = false).opensAtOnce)
+        assertEquals(false, exposed(SettingId.WIFI).opensAtOnce)
+        SettingId.entries.forEach { id ->
+            val checked = SettingRow(id, SettingState.UNKNOWN, confirmed = true)
+            assertEquals(id.name, true, checked.isProtected)
+            assertEquals(id.name, false, checked.opensAtOnce)
+        }
+        val lockdown =
+            SettingRow(SettingId.BIOMETRICS, SettingState.UNKNOWN, true, guidance = BiometricsSetting.USE_LOCKDOWN)
+        assertEquals(false, lockdown.opensAtOnce)
+    }
+
+    @Test
     fun aGestureToLearnUsesItsOwnTexts() {
         val row = SettingRow(
             SettingId.BIOMETRICS,
