@@ -124,15 +124,14 @@ jobs:
           {
             cat "fastlane/metadata/android/en-US/changelogs/$CODE.txt"
             echo
-            echo "Check the APK before installing it: its SHA-256 is in \`SHA256SUMS\`, and it must be signed with the certificate whose SHA-256 is:"
+            echo "<details>"
+            echo "<summary>If you want to verify a downloaded APK</summary>"
             echo
-            echo '```'
-            echo "$CERTIFICATE"
-            echo '```'
-            echo
-            echo '```sh'
-            echo "apksigner verify --print-certs protest-mode-$VERSION.apk"
-            echo '```'
+            echo "> It must be signed with the certificate whose SHA-256 is: \`$CERTIFICATE\`"
+            echo ">"
+            echo "> - With Java: \`keytool -printcert -jarfile protest-mode-$VERSION.apk\`"
+            echo "> - With the Android SDK: \`apksigner verify --print-certs protest-mode-$VERSION.apk\`"
+            echo "</details>"
           } > "$notes"
           prerelease=""
           case "$VERSION" in *-*) prerelease="--prerelease" ;; esac
