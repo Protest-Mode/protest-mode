@@ -55,8 +55,8 @@ enum class SettingId(
         desiredEnabled = true
     ),
     DEVICE_NAME(SettingCategory.ANONYMITY, RiskLevel.HIGH, setOf(L.FINGERPRINTING)),
-    VOICE_ASSISTANT(SettingCategory.ANONYMITY, RiskLevel.MODERATE, setOf(L.ACTIVITY_HISTORY)),
-    AD_ID(SettingCategory.ANONYMITY, RiskLevel.MODERATE, setOf(L.FINGERPRINTING, L.ACTIVITY_HISTORY))
+    AD_ID(SettingCategory.ANONYMITY, RiskLevel.HIGH, setOf(L.FINGERPRINTING, L.ACTIVITY_HISTORY)),
+    VOICE_ASSISTANT(SettingCategory.ANONYMITY, RiskLevel.MODERATE, setOf(L.ACTIVITY_HISTORY))
 }
 
 val SettingId.protectiveState: SettingState get() = if (desiredEnabled) SettingState.ON else SettingState.OFF
