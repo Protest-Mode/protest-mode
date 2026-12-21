@@ -5,6 +5,7 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.provider.Settings
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import app.protestmode.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -89,5 +90,32 @@ class AnonymitySettingsTest {
         installAssistant(micGranted = true, enabled = false)
 
         assertEquals(SettingState.OFF, VoiceAssistantSetting.state(context))
+    }
+
+    @Test
+    fun adIdIsHiddenWithoutGooglePlayServices() {
+        assertFalse(AdIdSetting.isAvailable(context))
+    }
+
+    @Test
+    fun adIdMustAlwaysBeChecked() {
+        shadowOf(context.packageManager).installPackage(
+            PackageInfo().apply {
+                packageName = AdIdSetting.GOOGLE_PLAY_SERVICES
+                applicationInfo = ApplicationInfo().apply {
+                    packageName = AdIdSetting.GOOGLE_PLAY_SERVICES
+                    enabled = true
+                }
+            }
+        )
+
+        assertTrue(AdIdSetting.isAvailable(context))
+        val reading = AdIdSetting.read(Probe(context))
+        assertEquals(SettingState.UNKNOWN, reading.state)
+        assertEquals(null, reading.confirmationKey)
+        assertEquals(R.string.why_ad_id, reading.guidance?.whyRes)
+        val guide = AdIdSetting.guideIntents(context).first()
+        assertEquals(HiddenActions.ADS_IDENTITY, guide.action)
+        assertEquals(AdIdSetting.GOOGLE_PLAY_SERVICES, guide.`package`)
     }
 }

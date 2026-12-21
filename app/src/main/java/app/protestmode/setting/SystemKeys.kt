@@ -19,6 +19,9 @@ internal object HiddenActions {
     const val NOTIFICATION = "android.settings.NOTIFICATION_SETTINGS"
     const val DEVICE_NAME = "android.settings.DEVICE_NAME"
 
+    // Google Play services screen with the "Delete advertising ID" option.
+    const val ADS_IDENTITY = "com.google.android.gms.adsidentity.ACTION_ADS_IDENTITY_SETTINGS"
+
     // Public only since API 36.1, but resolved by the system update screen of older releases.
     const val SYSTEM_UPDATE = "android.settings.SYSTEM_UPDATE_SETTINGS"
 }

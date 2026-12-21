@@ -52,6 +52,7 @@
     <string name="setting_advanced_protection">Protection avancée</string>
     <string name="setting_device_name">Nom de l\'appareil</string>
     <string name="setting_voice_assistant">Micro de l\'assistant vocal (« Hey Google »)</string>
+    <string name="setting_ad_id">Identifiant publicitaire</string>
     <string name="state_secure">Sécurisé</string>
     <string name="state_not_secure">Non sécurisé</string>
     <string name="state_enrolled">Enregistrée</string>
@@ -146,6 +147,7 @@
     <string name="why_advanced_protection">Des protections renforcées d\'Android sont désactivées.</string>
     <string name="why_device_name">Ce nom est visible autour de vous et peut vous identifier.</string>
     <string name="why_voice_assistant">Le micro reste à l\'écoute en permanence.</string>
+    <string name="why_ad_id">Les applis s\'en servent pour relier votre activité à ce téléphone.</string>
     <string name="why_unknown">L\'app ne peut pas lire ce réglage.</string>
     <!-- Steps of the setting dialog, one bullet per line. -->
     <string name="instruction_advanced_protection">Ouvrez %1$s › %2$s\nOuvrez %3$s\nActivez « %4$s »</string>
@@ -170,6 +172,7 @@
     <string name="instruction_security_patch">Installez les mises à jour proposées\nSi aucune n\'est proposée, votre téléphone n\'est plus mis à jour</string>
     <string name="instruction_uwb">Ouvrez %1$s\nDésactivez « %2$s »</string>
     <string name="instruction_voice_assistant">Retirez l\'accès au micro (%1$s › %2$s)\nOu désactivez l\'application</string>
+    <string name="instruction_ad_id">Touchez « %1$s » et confirmez\nDéjà fait s\'il en propose un nouveau\nChemin : %2$s › %3$s › %4$s › %5$s</string>
     <string name="instruction_wifi">Désactivez le Wi‑Fi</string>
     <string name="instruction_scan">Désactivez « %1$s »</string>
     <string name="instruction_scan_entry">Ouvrez %1$s › %2$s\nDésactivez « %3$s »</string>

@@ -27,6 +27,7 @@ val SettingId.setting: Setting
         SettingId.ADVANCED_PROTECTION -> AdvancedProtectionSetting
         SettingId.DEVICE_NAME -> DeviceNameSetting
         SettingId.VOICE_ASSISTANT -> VoiceAssistantSetting
+        SettingId.AD_ID -> AdIdSetting
     }
 
 object SettingCatalog {

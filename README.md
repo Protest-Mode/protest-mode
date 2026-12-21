@@ -20,7 +20,7 @@ Get your phone ready for a protest: limit tracking and protect your anonymity.
 ## Features
 
 - **Your protection at a glance:** exposed, partially protected or discreet.
-- **20 settings checked:** radios and location, screen lock and encryption, device name, voice assistant…
+- **21 settings checked:** radios and location, screen lock and encryption, device name, voice assistant, advertising ID…
 - **Direct access to settings:** open the right screen, with what to do for your Android version. You decide every change.
 - **A discreet icon:** the app can look like a weather, clock, calculator, flashlight or compass app.
 - **English, French, Spanish and Italian,** following the language of the phone.

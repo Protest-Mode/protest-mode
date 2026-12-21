@@ -52,6 +52,7 @@
     <string name="setting_advanced_protection">Advanced Protection</string>
     <string name="setting_device_name">Device name</string>
     <string name="setting_voice_assistant">Voice assistant microphone (“Hey Google”)</string>
+    <string name="setting_ad_id">Advertising ID</string>
     <string name="state_secure">Secure</string>
     <string name="state_not_secure">Not secure</string>
     <string name="state_enrolled">Enrolled</string>
@@ -145,6 +146,7 @@
     <string name="why_advanced_protection">Android\'s stronger protections are off.</string>
     <string name="why_device_name">This name is visible around you and can identify you.</string>
     <string name="why_voice_assistant">The microphone is always listening.</string>
+    <string name="why_ad_id">Apps use it to link your activity to this phone.</string>
     <string name="why_unknown">The app cannot read this setting.</string>
     <!-- Steps of the setting dialog, one bullet per line. -->
     <string name="instruction_advanced_protection">Open %1$s › %2$s\nOpen %3$s\nTurn on “%4$s”</string>
@@ -169,6 +171,7 @@
     <string name="instruction_security_patch">Install the updates offered\nIf none is offered, your phone no longer gets updates</string>
     <string name="instruction_uwb">Open %1$s\nTurn off “%2$s”</string>
     <string name="instruction_voice_assistant">Remove microphone access (%1$s › %2$s)\nOr disable the app</string>
+    <string name="instruction_ad_id">Tap “%1$s” and confirm\nAlready done if it offers a new one\nPath: %2$s › %3$s › %4$s › %5$s</string>
     <string name="instruction_wifi">Turn off Wi‑Fi</string>
     <string name="instruction_scan">Turn off “%1$s”</string>
     <string name="instruction_scan_entry">Open %1$s › %2$s\nTurn off “%3$s”</string>

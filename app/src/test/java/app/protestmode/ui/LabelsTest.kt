@@ -50,7 +50,8 @@ class LabelsTest {
             SettingId.BIOMETRICS to R.string.target_remove,
             SettingId.LOCK_DELAY to R.string.target_shorten,
             SettingId.DEVICE_NAME to R.string.target_change,
-            SettingId.VOICE_ASSISTANT to R.string.target_block
+            SettingId.VOICE_ASSISTANT to R.string.target_block,
+            SettingId.AD_ID to R.string.target_remove
         ).forEach { (id, action) -> assertEquals(id.name, action, exposed(id).verdictRes()) }
     }
 
