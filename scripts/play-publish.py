@@ -1,18 +1,23 @@
 #!/usr/bin/env python3
-"""Publishes a signed AAB to a Google Play track with the release notes of every language.
+"""Publishes a signed AAB to a Google Play track with the release notes of every language,
+or syncs the store listing texts.
 
 Usage:
     scripts/play-publish.py --aab <file> --version-code <n> --version-name <name> [--track production]
     scripts/play-publish.py --check
+    scripts/play-publish.py --listings [--apply]
 
 The service account key is read from PLAY_SERVICE_ACCOUNT_JSON (its content), or from the file named
 by PLAY_SERVICE_ACCOUNT_FILE. It is signed with openssl: no third-party library is needed.
 --check only opens an edit, prints the current state of the track and discards the edit.
 A version already on the track is left as is, so that the release workflow can be run again.
+--listings prints how the title and descriptions on Google Play differ from fastlane/metadata;
+with --apply, it sends the texts of the repository.
 """
 
 import argparse
 import base64
+import difflib
 import json
 import os
 import subprocess
@@ -91,6 +96,42 @@ def call(method, url, body=None, content_type="application/json", access=None):
     return json.loads(data) if data else {}
 
 
+# Listing field -> (file in fastlane/metadata/android/<locale>, Play limit in characters).
+LISTING_FIELDS = {
+    "title": ("title.txt", 30),
+    "shortDescription": ("short_description.txt", 80),
+    "fullDescription": ("full_description.txt", 4000),
+}
+
+
+def sync_listings(access, edit, apply):
+    changed = 0
+    for folder in sorted(METADATA.iterdir()):
+        current = call("GET", f"{API}/edits/{edit}/listings/{folder.name}", access=access)
+        wanted = {}
+        for field, (name, limit) in LISTING_FIELDS.items():
+            text = (folder / name).read_text().strip()
+            if len(text) > limit:
+                fail(f"{folder / name} is longer than {limit} characters")
+            wanted[field] = text
+            diff = [line for line in difflib.unified_diff(
+                current.get(field, "").strip().splitlines(), text.splitlines(), lineterm="", n=0)
+                if line[:1] in "+-" and line[:3] not in ("+++", "---")]
+            if diff:
+                print(f"{folder.name} {field}:")
+                print("\n".join(f"  {line}" for line in diff))
+        if any(current.get(field, "").strip() != text for field, text in wanted.items()):
+            changed += 1
+            if apply:
+                call("PATCH", f"{API}/edits/{edit}/listings/{folder.name}", json.dumps(wanted).encode(), access=access)
+    if apply and changed:
+        call("POST", f"{API}/edits/{edit}:commit", b"", access=access)
+        print(f"{changed} listings updated")
+    else:
+        call("DELETE", f"{API}/edits/{edit}", access=access)
+        print(f"{changed} listings differ" + ("" if changed == 0 or apply else ": run again with --apply to send them"))
+
+
 def release_notes(version_code):
     notes = []
     for folder in sorted(METADATA.iterdir()):
@@ -111,9 +152,13 @@ def main():
     parser.add_argument("--version-name")
     parser.add_argument("--track", default="production")
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--listings", action="store_true")
+    parser.add_argument("--apply", action="store_true")
     args = parser.parse_args()
+    if args.apply and not args.listings:
+        fail("--apply only goes with --listings")
 
-    if not args.check:
+    if not (args.check or args.listings):
         if not (args.aab and args.version_code and args.version_name):
             fail("--aab, --version-code and --version-name are required")
         notes = release_notes(args.version_code)
@@ -121,6 +166,10 @@ def main():
 
     access = token(service_account())
     edit = call("POST", f"{API}/edits", b"{}", access=access)["id"]
+
+    if args.listings:
+        sync_listings(access, edit, args.apply)
+        return
 
     if args.check:
         track = call("GET", f"{API}/edits/{edit}/tracks/{args.track}", access=access)
