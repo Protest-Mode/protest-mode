@@ -51,6 +51,15 @@ jobs:
           echo "version=$tag" >> "$GITHUB_OUTPUT"
           echo "code=$code" >> "$GITHUB_OUTPUT"
 
+      # Before anything is published, so that a missing translation stops the release early.
+      - name: Write the release notes
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          CODE: ${{ steps.version.outputs.code }}
+        run: |
+          python3 -I scripts/release-notes.py --version-code "$CODE" --version-name "$VERSION" \
+            --certificate "$CERTIFICATE" > "$RUNNER_TEMP/notes.md"
+
       - name: Check, test and build
         run: ./gradlew --console=plain ktlintCheck lintDebug testDebugUnitTest assembleRelease bundleRelease
 
@@ -118,22 +127,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ steps.version.outputs.version }}
-          CODE: ${{ steps.version.outputs.code }}
         run: |
-          notes="$RUNNER_TEMP/notes.md"
-          {
-            sed "s/^• /- /" "fastlane/metadata/android/en-US/changelogs/$CODE.txt"
-            echo
-            echo "<details>"
-            echo "<summary>If you want to verify a downloaded APK</summary>"
-            echo
-            echo "> It must be signed with the certificate whose SHA-256 is: \`$CERTIFICATE\`"
-            echo ">"
-            echo "> - With Java: \`keytool -printcert -jarfile protest-mode-$VERSION.apk\`"
-            echo "> - With the Android SDK: \`apksigner verify --print-certs protest-mode-$VERSION.apk\`"
-            echo "</details>"
-          } > "$notes"
           prerelease=""
           case "$VERSION" in *-*) prerelease="--prerelease" ;; esac
           gh release create "$GITHUB_REF_NAME" dist/*.apk dist/SHA256SUMS \
-            --title "Protest Mode $VERSION" --notes-file "$notes" $prerelease
+            --title "Protest Mode $VERSION" --notes-file "$RUNNER_TEMP/notes.md" $prerelease
