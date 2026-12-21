@@ -1,1 +1,2 @@
-Nueva comprobación: desactivación del ID de publicidad. Las instrucciones siguen disponibles tras una comprobación manual.
+• Nueva comprobación: desactivación del ID de publicidad
+• Las instrucciones siguen disponibles tras una comprobación manual

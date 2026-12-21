@@ -1,1 +1,3 @@
-Ajustes e indicadores de la app más claros. Mejor rendimiento y estabilidad. Una presentación de la app tras la instalación.
+• Ajustes e indicadores de la app más claros
+• Mejor rendimiento y estabilidad
+• Una presentación de la app tras la instalación

@@ -1,1 +1,2 @@
-New check: turning off the advertising ID. Steps stay available after a manual check.
+• New check: turning off the advertising ID
+• Steps stay available after a manual check

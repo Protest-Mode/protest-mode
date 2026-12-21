@@ -1,1 +1,2 @@
-Compatibilidad con el modo Bloqueo. Nombres de configuración más exactos.
+• Compatibilidad con el modo Bloqueo
+• Nombres de configuración más exactos

@@ -1,1 +1,2 @@
-Nuovo controllo: disattivazione dell'ID pubblicità. Le istruzioni restano disponibili dopo un controllo manuale.
+• Nuovo controllo: disattivazione dell'ID pubblicità
+• Le istruzioni restano disponibili dopo un controllo manuale

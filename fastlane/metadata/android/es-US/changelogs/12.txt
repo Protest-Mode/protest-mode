@@ -1,1 +1,2 @@
-Nueva verificación: desactivación del ID de publicidad. Las instrucciones siguen disponibles después de una verificación manual.
+• Nueva verificación: desactivación del ID de publicidad
+• Las instrucciones siguen disponibles después de una verificación manual

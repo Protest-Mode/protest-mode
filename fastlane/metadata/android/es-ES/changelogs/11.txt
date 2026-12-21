@@ -1,1 +1,2 @@
-Compatibilidad con el bloqueo de seguridad. Nombres de ajustes más exactos.
+• Compatibilidad con el bloqueo de seguridad
+• Nombres de ajustes más exactos

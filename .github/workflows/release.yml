@@ -122,7 +122,7 @@ jobs:
         run: |
           notes="$RUNNER_TEMP/notes.md"
           {
-            cat "fastlane/metadata/android/en-US/changelogs/$CODE.txt"
+            sed "s/^• /- /" "fastlane/metadata/android/en-US/changelogs/$CODE.txt"
             echo
             echo "<details>"
             echo "<summary>If you want to verify a downloaded APK</summary>"

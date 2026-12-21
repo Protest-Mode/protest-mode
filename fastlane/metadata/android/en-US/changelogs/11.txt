@@ -1,1 +1,2 @@
-Lockdown support. More accurate setting names.
+• Lockdown support
+• More accurate setting names
